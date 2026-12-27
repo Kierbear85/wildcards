@@ -1,0 +1,74 @@
+{colors} {materials} blouse
+{colors} {materials} crop top
+{colors} {materials} tank top
+{colors} {materials} sweater
+{colors} {materials} corset
+{colors} {materials} shirt
+{lingerie_tops}
+{colors} {materials} t-shirt
+{colors} {materials} cropped t-shirt
+{colors} {materials} high-cropped t-shirt
+bandana top
+strapless shirt
+{colors} {materials} tank top
+{colors} {materials} sweater
+{colors} {materials} corset top
+{colors} cotton graphic t-shirt
+{colors} {materials} corset
+bralette
+{colors} {materials} bustier
+{colors} {materials} off-the-shoulder top
+{colors} {materials} halter top
+{colors} {materials} one-shoulder top
+{colors} {materials} sleeveless top 
+{colors} {materials} bodice
+{colors} {materials} long-sleeve shirt
+{colors} {materials} button-down
+{colors} {materials} turtleneck
+{colors} {materials} mock turtleneck
+{colors} cotton baby tee 
+{colors} tube top
+cardigan 
+tunic
+flannel
+tucked-in shirt
+oversized t-shirt
+raglan shirt
+v-neck top
+camisole
+spaghetti strap top
+{colors} hoodie
+{colors} crop hoodie
+peplum top
+{colors} {materials} fringed top
+{colors} sequin top
+{colors} {materials} sheer top
+{colors} {materials} mesh top
+{colors} {materials} ruffle top
+{colors} {materials} ruched top
+{colors} {materials} smocked top
+{colors} {materials} asymmetric top
+{colors} {materials} cowl neck top
+{colors} {materials} plunging neckline top
+{colors} {materials} choker top
+{colors} {materials} puff sleeve top
+{colors} {materials} bell sleeve top
+{colors} {materials} batwing top
+{colors} {materials} tie-front top
+{colors} {materials} knot front top
+{colors} {materials} ruffled blouse
+{colors} denim shirt
+{colors} leather top
+{colors} lace top
+{colors} embroidered top
+{colors} satin blouse
+{colors} silk blouse
+{colors} {materials} knit top
+{colors} velvet top
+vest top
+cardigan crop
+turtleneck sweater
+long-sleeve crop top
+long-sleeve crop t-shirt
+leather vest
+leather vest over a ruffle-sleeved blouse

@@ -1,0 +1,216 @@
+a nearby brass oil lantern
+a crackling hearth fire
+overhead industrial fluorescent strips
+a single hanging tungsten work bulb
+a rain-slicked neon street sign
+low afternoon sunlight breaking through heavy drapes
+an open furnace grate
+the rhythmic sweep of a lighthouse beacon
+a dashboard CRT terminal in the darkness
+a pair of idling high-beam headlights
+guttering beeswax candles lining the table
+a skylight under an overcast sky
+a sputtering roadside flare
+luminescent emergency wall strips
+the pale silver glow of a full moon cutting through cloud cover
+a high-pressure sodium streetlight casting a harsh amber haze
+dappled sunlight filtering through a dense tree canopy
+the flickering blue wash of a muted television screen
+a glowing cigarette cherry ember in the shadows
+the intense cobalt arc of an electric welding torch
+a sea of phosphorescent bioluminescent algae along the shoreline
+the golden, low-angle light of magic hour just before sunset
+a handheld red safety flare throwing thick smoke
+the cold green phosphor sweep of an antique oscilloscope screen
+a solitary iron gas streetlamp hissing in the fog
+the brief, blinding crack of distant cloud-to-ground lightning
+the amber warmth of an Edison bulb beneath an enamel shade
+the rhythmic flash of a red aerial obstruction beacon atop a radio tower
+a beam of dust-mote-filled sunlight piercing a warehouse transom
+the eerie green glow of emergency exit signage in an unlit corridor
+the soft, diffused bloom of paper Japanese chochin lanterns
+a towering open-air bonfire sending spirals of embers upward
+the dancing reflections of sunlight bouncing off water onto a ceiling
+a focused beam from a heavy-duty tactical flashlight cutting through mist
+the molten orange bleed of an iron foundry pour
+a strand of warm fairy lights strung haphazardly along a timber beam
+the cool, ambient radiance of a frosted glass privacy window at dusk
+a kerosene pressure lamp emitting an intense, white-hot hiss
+the faint, ghostly violet of an ultraviolet blacklight
+the harsh halogen glow of a football stadium floodlight tower
+a backlit stained-glass window throwing vivid jewel-toned patterns across the floor
+the strobe of rotating amber construction vehicle hazard lights
+a bedside gooseneck reading lamp pooling light onto an open book
+the cold, sterile illumination of an operating room overhead surgical scialytic lamp
+morning sunlight
+golden hour light
+fluorescent ceiling strips
+neon billboard glow
+open fireplace
+lantern light
+overhead studio softbox
+halogen streetlamps
+glow of a dashboard terminal
+single overhead tungsten bulb
+illuminated by the warm, flickering glow of a nearby oil lantern
+10|overhead industrial fluorescent tubes
+10|vintage amber Edison bulbs
+10|warm halogen streetlamps
+8|high-end retail recessed spotlighting
+8|a large diffused softbox
+8|vibrant neon storefront signage
+8|a bare hanging tungsten bulb
+8|linear LED architectural strip lights
+7|a soft-glow Japanese paper lantern
+6|indirect cove lighting hidden along the ceiling edge
+6|a backlit frosted glass panel
+6|warm candlelight from clustered tea lights
+5|the cold, flickering phosphor glow of an old CRT television
+5|the glow of an illuminated bus stop display panel
+5|the sweep of a car's xenon headlights
+5|a tall halogen floor standing lamp
+4|a flickering kerosene camping lantern
+4|an open brick hearth fireplace
+4|colored acrylic lightboxes
+4|a handheld photographer's beauty dish
+3|the harsh, unshaded glare of an industrial floodlight
+3|a high-tech holographic display terminal
+2|sparkler trails and handheld flares
+2|under-counter accent LEDs
+pendant lamps and recessed fixtures
+afternoon sunlight
+midday sunlight
+late afternoon sunlight
+early dawn light
+pale pre-dawn light
+overcast daylight
+moonlight
+starlight
+sunlight streaming through a skylight
+sunlight filtering through tree branches
+sunlight filtering through sheer curtains
+sunlight reflected off snow
+sunlight reflected off water
+light from a cloudy sky
+distant sunset glow
+light from a nearby bonfire
+campfire light
+wall sconces
+ceiling-mounted spotlights
+recessed ceiling downlights
+track lighting
+ceiling pendant lights
+chandelier lighting
+under-cabinet lighting
+wall-mounted uplights
+floor-level architectural lighting
+stairwell lighting
+illuminated handrail strips
+backlit architectural panels
+skylight illumination
+clerestory window light
+light spilling through an open doorway
+light spilling through an adjacent room
+light from a partially open door
+a shaded bedside lamp
+a table lamp with a fabric shade
+a bedside reading lamp
+a standing floor lamp
+a hotel bedside lamp
+a desk lamp
+a dressing table mirror with integrated lights
+a bathroom vanity light
+a row of bathroom mirror bulbs
+a candle in a glass holder
+a cluster of pillar candles
+a wall-mounted candle sconce
+a chandelier
+a decorative pendant lamp
+a restaurant table lamp
+a glowing bar shelf
+backlit liquor bottles on a bar
+illuminated display shelving
+a glowing vending machine
+an illuminated advertising panel
+a digital advertising screen
+an electronic information display
+a traffic signal
+a pedestrian crossing signal
+a railway platform display
+an illuminated street sign
+a storefront window
+a glowing convenience store interior
+a gas station canopy
+a gas station price sign
+a parking garage light fixture
+a building entrance canopy
+a brightly illuminated billboard
+a rotating emergency vehicle beacon
+a police vehicle light bar
+a construction warning beacon
+car headlights
+car taillights
+car interior lighting
+a dashboard display
+an illuminated instrument cluster
+a GPS navigation screen
+a smartphone screen
+a tablet screen
+a laptop display
+a train carriage interior
+a train platform light
+a bus interior light
+an aircraft cabin light
+an aircraft reading lamp
+a motorcycle headlight
+a bicycle headlamp
+industrial high-bay lights
+industrial sodium-vapor lamps
+mercury-vapor warehouse lights
+a welding arc
+an arc-welding torch
+a furnace opening
+a kiln opening
+a blast furnace
+a molten metal vat
+an industrial warning beacon
+a rotating warning light
+machinery indicator lights
+illuminated control panels
+a server rack's status lights
+emergency lighting
+a red emergency exit sign
+the glow of a computer monitor
+the glow of a laptop screen
+the glow of a smartphone screen
+the glow of a tablet display
+an illuminated touchscreen kiosk
+a bank of server status LEDs
+RGB computer lighting
+a transparent OLED display
+a large digital display wall
+an LED video wall
+a holographic projection
+a projected interface
+a scanning laser display
+a medical monitor
+an MRI scanner display
+a futuristic control console
+a glowing reactor core
+a glowing energy conduit
+a campfire
+a bonfire
+a brazier
+a fire pit
+a wall-mounted torch
+a pair of burning torches
+a row of oil lamps
+a hurricane lamp
+a candlelit chandelier
+a candle on a tabletop
+a cluster of burning candles
+a fireplace grate
+a wood-burning stove
+a furnace
+a forge
+a glowing ember bed

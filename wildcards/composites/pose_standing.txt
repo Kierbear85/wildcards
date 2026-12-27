@@ -1,0 +1,4 @@
+{alert_standing}
+{casual_standing}
+{confident_standing}
+{Disciplined_standing}

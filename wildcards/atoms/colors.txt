@@ -1,0 +1,2576 @@
+black
+jet black
+pitch black
+raven black
+charcoal black
+coal black
+ebony black
+onyx black
+ink black
+soot black
+midnight black
+blue-black
+brown-black
+soft black
+matte black
+white
+pure white
+snow white
+ivory white
+chalk white
+porcelain white
+pearl white
+milk white
+cream white
+off-white
+antique white
+bone white
+linen white
+alabaster white
+eggshell white
+parchment white
+vanilla white
+frost white
+platinum white
+silver white
+ash white
+smoke white
+grey
+light grey
+pale grey
+medium grey
+dark grey
+charcoal grey
+slate grey
+steel grey
+iron grey
+ash grey
+smoke grey
+stone grey
+pebble grey
+dove grey
+cloud grey
+mist grey
+fog grey
+storm grey
+graphite grey
+gunmetal grey
+pewter grey
+flint grey
+cement grey
+concrete grey
+mushroom grey
+warm grey
+cool grey
+blue-grey
+green-grey
+brown-grey
+taupe grey
+greige
+silver grey
+platinum grey
+lead grey
+battleship grey
+cadet grey
+feldgrau
+gainsboro
+dim grey
+light slate grey
+slate grey
+dark slate grey
+red
+bright red
+pure red
+true red
+scarlet
+crimson
+dark crimson
+deep crimson
+ruby red
+garnet red
+cardinal red
+carmine red
+vermilion
+vermillion red
+fire engine red
+signal red
+cherry red
+blood red
+oxblood
+burgundy
+wine red
+claret
+maroon
+dark maroon
+brick red
+rust red
+iron red
+oxide red
+terracotta red
+tomato red
+poppy red
+coquelicot
+geranium red
+pepper red
+candy apple red
+lipstick red
+coral red
+salmon red
+rose red
+raspberry red
+strawberry red
+watermelon red
+cranberry red
+currant red
+pomegranate red
+mahogany red
+chestnut red
+copper red
+burnt red
+burnt sienna
+red ochre
+Indian red
+Venetian red
+Tuscan red
+Persian red
+Turkish red
+Chinese red
+Japanese red
+Cuban red
+brick dust red
+dried blood red
+oxblood red
+ruby
+pomegranate
+cerise
+cherry
+flame red
+ember red
+lava red
+cinnabar
+red-orange
+orange-red
+pink
+pale pink
+light pink
+baby pink
+powder pink
+blush pink
+ballet pink
+shell pink
+cotton candy pink
+carnation pink
+rose pink
+tea rose pink
+dusty pink
+dusty rose
+antique pink
+old rose
+muted pink
+soft pink
+warm pink
+cool pink
+pastel pink
+bright pink
+hot pink
+shocking pink
+neon pink
+fluorescent pink
+fuchsia pink
+magenta pink
+deep pink
+dark pink
+bubblegum pink
+flamingo pink
+salmon pink
+coral pink
+peach pink
+apricot pink
+watermelon pink
+raspberry pink
+strawberry pink
+candy pink
+sugar pink
+carnation
+cerise pink
+rosewood pink
+mauve pink
+lilac pink
+lavender pink
+orchid pink
+amaranth pink
+rose quartz
+pink pearl
+pink beige
+pink taupe
+pinkish grey
+pinkish brown
+pinkish purple
+pinkish red
+orange
+pure orange
+bright orange
+vivid orange
+dark orange
+light orange
+pale orange
+burnt orange
+rust orange
+tangerine
+mandarin orange
+pumpkin orange
+carrot orange
+apricot orange
+peach orange
+persimmon
+papaya orange
+mango orange
+clementine orange
+saffron orange
+amber orange
+honey orange
+copper orange
+cinnamon orange
+spice orange
+clay orange
+terracotta orange
+ochre orange
+orange ochre
+safety orange
+international orange
+traffic orange
+neon orange
+fluorescent orange
+persian orange
+atomic orange
+sunset orange
+flame orange
+ember orange
+coral orange
+salmon orange
+rust
+copper
+copper brown
+burnt orange-red
+red-orange
+yellow-orange
+orange-yellow
+yellow
+pure yellow
+bright yellow
+lemon yellow
+canary yellow
+butter yellow
+pale yellow
+light yellow
+soft yellow
+pastel yellow
+cream yellow
+vanilla yellow
+primrose yellow
+daffodil yellow
+sunflower yellow
+golden yellow
+mustard yellow
+ochre yellow
+saffron yellow
+amber yellow
+honey yellow
+maize yellow
+corn yellow
+banana yellow
+citron yellow
+chartreuse yellow
+acid yellow
+neon yellow
+fluorescent yellow
+electric yellow
+taxi yellow
+school bus yellow
+traffic yellow
+sulphur yellow
+sulfur yellow
+flax yellow
+straw yellow
+wheat yellow
+champagne yellow
+butterscotch yellow
+caramel yellow
+curry yellow
+citrine yellow
+mimosa yellow
+goldenrod
+naples yellow
+cadmium yellow
+Indian yellow
+orpiment yellow
+mustard
+ochre
+yellow ochre
+raw sienna
+yellow sienna
+lemon
+amber
+deep amber
+dark amber
+pale amber
+gold
+pure gold
+bright gold
+metallic gold
+antique gold
+old gold
+rose gold
+champagne gold
+pale gold
+light gold
+dark gold
+deep gold
+burnished gold
+brushed gold
+matte gold
+satin gold
+honey gold
+rich gold
+imperial gold
+golden bronze
+golden brown
+golden yellow
+golden beige
+golden tan
+golden olive
+golden ochre
+green
+pure green
+true green
+bright green
+light green
+pale green
+dark green
+deep green
+forest green
+hunter green
+jungle green
+woodland green
+pine green
+spruce green
+fir green
+moss green
+olive green
+army green
+military green
+khaki green
+sage green
+celadon green
+sea green
+marine green
+emerald green
+jade green
+malachite green
+shamrock green
+clover green
+grass green
+leaf green
+fern green
+bottle green
+racing green
+British racing green
+viridian green
+verdigris green
+chlorophyll green
+parrot green
+apple green
+lime green
+key lime green
+pear green
+pistachio green
+avocado green
+artichoke green
+asparagus green
+celery green
+cucumber green
+pickle green
+mint green
+spearmint green
+peppermint green
+seafoam green
+foam green
+pale seafoam green
+eucalyptus green
+laurel green
+bay leaf green
+willow green
+lichen green
+lichen
+fern
+thyme green
+basil green
+rosemary green
+matcha green
+tea green
+bamboo green
+palm green
+cactus green
+algae green
+kelp green
+lichen green
+swamp green
+marsh green
+bog green
+olive drab
+drab green
+mud green
+earth green
+pea green
+green pea
+spring green
+fresh green
+pastel green
+neon green
+fluorescent green
+electric green
+acid green
+toxic green
+radioactive green
+slime green
+chartreuse
+yellow-green
+green-yellow
+blue-green
+green-blue
+grey-green
+gray-green
+brown-green
+black-green
+dark teal green
+emerald
+jade
+malachite
+peridot green
+aventurine green
+amazonite green
+viridian
+veronese green
+Paris green
+Scheele's green
+sap green
+terre verte
+hooker's green
+olive
+dark olive
+light olive
+olive drab green
+moss
+seaweed green
+bottle green
+deep green
+midnight green
+blue
+pure blue
+true blue
+primary blue
+bright blue
+light blue
+pale blue
+baby blue
+powder blue
+sky blue
+clear sky blue
+cerulean blue
+azure blue
+cobalt blue
+ultramarine blue
+royal blue
+imperial blue
+navy blue
+midnight blue
+dark blue
+deep blue
+electric blue
+neon blue
+fluorescent blue
+ice blue
+glacier blue
+arctic blue
+frost blue
+steel blue
+slate blue
+denim blue
+jean blue
+indigo blue
+Prussian blue
+Persian blue
+Egyptian blue
+Maya blue
+Saxon blue
+Oxford blue
+Yale blue
+air force blue
+cadet blue
+cornflower blue
+periwinkle blue
+forget-me-not blue
+delft blue
+Wedgwood blue
+Capri blue
+Carolina blue
+Dodger blue
+Dodger blue
+French blue
+Danish blue
+Swedish blue
+Tiffany blue
+Peacock blue
+petrol blue
+mineral blue
+ocean blue
+deep ocean blue
+marine blue
+naval blue
+deep sea blue
+Atlantic blue
+Pacific blue
+Mediterranean blue
+lagoon blue
+pool blue
+swimming pool blue
+tropical blue
+Caribbean blue
+Bermuda blue
+Bahama blue
+Sapphire blue
+lapis lazuli blue
+aquamarine blue
+blue topaz
+blue zircon
+blue turquoise
+cyan blue
+aqua blue
+teal blue
+blue teal
+blue-grey
+blue-gray
+blue-black
+blue-violet
+violet-blue
+blue-green
+greenish blue
+smoky blue
+dusty blue
+muted blue
+washed blue
+pastel blue
+vintage blue
+antique blue
+faded blue
+storm blue
+rain blue
+raincloud blue
+smoke blue
+mist blue
+haze blue
+shadow blue
+twilight blue
+dusk blue
+dawn blue
+moonlight blue
+deep space blue
+cosmic blue
+ink blue
+sailor blue
+midnight sapphire
+royal sapphire
+cobalt
+ultramarine
+cerulean
+azure
+lapis lazuli
+Prussian blue
+indigo
+dark indigo
+deep indigo
+electric indigo
+soft indigo
+denim
+slate blue
+periwinkle
+cornflower
+lavender blue
+lilac blue
+iceberg blue
+bluebell blue
+bluebonnet blue
+gentian blue
+lobelia blue
+hyacinth blue
+iris blue
+hydrangea blue
+bellflower blue
+thistle blue
+purple
+pure purple
+true purple
+bright purple
+light purple
+pale purple
+dark purple
+deep purple
+royal purple
+imperial purple
+regal purple
+Tyrian purple
+Byzantium purple
+Persian purple
+Mauve purple
+amethyst purple
+violet purple
+orchid purple
+plum purple
+eggplant purple
+aubergine purple
+grape purple
+mulberry purple
+boysenberry purple
+blackberry purple
+fig purple
+raisin purple
+wine purple
+royal violet
+electric purple
+neon purple
+fluorescent purple
+pastel purple
+dusty purple
+muted purple
+smoky purple
+ash purple
+grey-purple
+gray-purple
+blue-purple
+red-purple
+pink-purple
+brown-purple
+lavender purple
+lilac purple
+wisteria purple
+heather purple
+thistle purple
+iris purple
+heliotrope purple
+mauve
+deep mauve
+dusty mauve
+antique mauve
+French mauve
+pale mauve
+dark mauve
+orchid
+dark orchid
+medium orchid
+wild orchid
+purple orchid
+royal orchid
+lavender
+pale lavender
+light lavender
+dark lavender
+deep lavender
+frosted lavender
+smoky lavender
+grey lavender
+blue lavender
+pink lavender
+lavender grey
+lavender blue
+lavender blush
+lilac
+pale lilac
+light lilac
+dark lilac
+deep lilac
+dusty lilac
+muted lilac
+antique lilac
+soft lilac
+wisteria
+amethyst
+deep amethyst
+pale amethyst
+dark amethyst
+royal amethyst
+plum
+deep plum
+dark plum
+light plum
+pale plum
+dusty plum
+wine plum
+black plum
+eggplant
+aubergine
+mulberry
+deep mulberry
+dark mulberry
+boysenberry
+blackberry
+grape purple
+grape
+raisin purple
+damson purple
+fig
+magenta
+pure magenta
+bright magenta
+dark magenta
+deep magenta
+hot magenta
+electric magenta
+neon magenta
+fluorescent magenta
+fuchsia
+deep fuchsia
+dark fuchsia
+bright fuchsia
+electric fuchsia
+neon fuchsia
+cerise
+amaranth
+raspberry purple
+orchid pink
+red-violet
+violet-red
+blue-violet
+violet-blue
+indigo-violet
+red
+red-purple
+purple-red
+brown
+pure brown
+dark brown
+light brown
+medium brown
+pale brown
+deep brown
+rich brown
+warm brown
+cool brown
+neutral brown
+chocolate brown
+dark chocolate brown
+milk chocolate brown
+cocoa brown
+coffee brown
+espresso brown
+mocha brown
+cappuccino brown
+latte brown
+caramel brown
+toffee brown
+butterscotch brown
+cinnamon brown
+nutmeg brown
+clove brown
+ginger brown
+spice brown
+chestnut brown
+mahogany brown
+walnut brown
+pecan brown
+hazelnut brown
+almond brown
+acorn brown
+oak brown
+teak brown
+mahogany
+rosewood brown
+cedar brown
+sandalwood brown
+maple brown
+birch brown
+beech brown
+ash brown
+pine brown
+driftwood brown
+bark brown
+tree bark brown
+earth brown
+soil brown
+mud brown
+peat brown
+bog brown
+clay brown
+pottery brown
+terracotta brown
+rust brown
+copper brown
+bronze brown
+umber brown
+raw umber
+burnt umber
+sienna brown
+raw sienna
+burnt sienna
+ochre brown
+yellow ochre
+red ochre
+sepia brown
+saddle brown
+sienna
+taupe
+dark taupe
+light taupe
+warm taupe
+cool taupe
+mushroom taupe
+greige taupe
+beige brown
+brown beige
+brown-grey
+brown-gray
+grey-brown
+gray-brown
+olive brown
+greenish brown
+reddish brown
+yellowish brown
+golden brown
+orange brown
+purple brown
+pinkish brown
+umber
+bistre
+russet
+sorrel brown
+fawn brown
+camel brown
+tan
+light tan
+dark tan
+sand tan
+golden tan
+warm tan
+cool tan
+desert tan
+camel tan
+leather tan
+saddle tan
+tawny
+fawn
+camel
+khaki
+light khaki
+dark khaki
+olive khaki
+sand
+pale sand
+warm sand
+desert sand
+beach sand
+dune sand
+stone beige
+beige
+light beige
+dark beige
+pale beige
+warm beige
+cool beige
+neutral beige
+pink beige
+yellow beige
+grey beige
+greige
+oatmeal
+oat beige
+wheat beige
+biscuit beige
+almond beige
+vanilla beige
+champagne beige
+linen beige
+parchment beige
+ecru
+unbleached linen
+natural linen
+ivory beige
+bone beige
+cream beige
+mushroom beige
+putty beige
+fossil beige
+flesh beige
+buff
+pale buff
+golden buff
+camel buff
+wheat
+pale wheat
+golden wheat
+straw
+pale straw
+hay
+oat
+oatmeal
+oat beige
+biscuit
+shortbread beige
+cookie beige
+bread crust brown
+toast brown
+crust brown
+maple syrup brown
+honey brown
+molasses brown
+treacle brown
+caramel
+dark caramel
+light caramel
+burnt caramel
+butterscotch
+toffee
+fudge brown
+praline brown
+nougat brown
+marzipan beige
+hazelnut
+pecan
+walnut
+chestnut
+acorn
+coffee
+espresso
+mocha
+cocoa
+chocolate
+dark chocolate
+milk chocolate
+white chocolate
+café au lait
+cappuccino
+latte
+macchiato brown
+cinnamon
+nutmeg
+ginger
+clove
+allspice brown
+paprika brown
+curry brown
+saffron brown
+copper
+pure copper
+bright copper
+dark copper
+antique copper
+aged copper
+burnished copper
+polished copper
+matte copper
+rose copper
+red copper
+orange copper
+copper penny
+copper oxide
+bronze
+dark bronze
+light bronze
+antique bronze
+aged bronze
+burnished bronze
+polished bronze
+matte bronze
+metallic bronze
+gunmetal bronze
+green bronze
+brown bronze
+brass
+antique brass
+aged brass
+polished brass
+burnished brass
+satin brass
+matte brass
+golden brass
+yellow brass
+red brass
+white brass
+pewter
+dark pewter
+light pewter
+antique pewter
+silver
+pure silver
+bright silver
+dark silver
+light silver
+antique silver
+aged silver
+polished silver
+brushed silver
+matte silver
+satin silver
+metallic silver
+sterling silver
+oxidised silver
+oxidized silver
+blackened silver
+silver grey
+silver blue
+silver green
+silver pink
+silver purple
+silver beige
+silver taupe
+platinum
+platinum grey
+metallic platinum
+palladium
+chrome
+chromium
+nickel
+titanium
+tungsten
+iron
+cast iron grey
+forged iron grey
+steel
+stainless steel grey
+blue steel
+gunmetal
+graphite
+lead
+mercury grey
+tin grey
+zinc grey
+aluminium grey
+aluminum grey
+metallic grey
+metallic blue
+metallic green
+metallic red
+metallic purple
+metallic pink
+metallic orange
+metallic yellow
+metallic brown
+metallic black
+metallic white
+metallic turquoise
+metallic teal
+metallic copper
+metallic rose
+metallic champagne
+metallic ivory
+rose gold
+white gold
+yellow gold
+green gold
+red gold
+blue gold
+electrum
+bronze green
+verdigris
+rust
+rust orange
+rust red
+rust brown
+oxidised copper
+oxidized copper
+patina green
+patina blue
+patina turquoise
+turquoise
+pale turquoise
+light turquoise
+dark turquoise
+deep turquoise
+bright turquoise
+muted turquoise
+dusty turquoise
+pastel turquoise
+electric turquoise
+neon turquoise
+blue turquoise
+green turquoise
+turquoise blue
+turquoise green
+robin's egg blue
+robin egg blue
+tiffany blue
+aqua
+pale aqua
+light aqua
+dark aqua
+deep aqua
+bright aqua
+electric aqua
+neon aqua
+aqua green
+aqua blue
+aquamarine
+pale aquamarine
+light aquamarine
+dark aquamarine
+deep aquamarine
+blue aquamarine
+green aquamarine
+mint
+pale mint
+light mint
+dark mint
+deep mint
+mint cream
+mint ice
+frosted mint
+seafoam
+pale seafoam
+dark seafoam
+blue seafoam
+green seafoam
+foam green
+lagoon
+lagoon blue
+lagoon green
+teal
+pure teal
+light teal
+pale teal
+dark teal
+deep teal
+bright teal
+muted teal
+dusty teal
+smoky teal
+blue teal
+green teal
+petrol teal
+dark petrol
+petrol blue
+peacock teal
+ocean teal
+tropical teal
+jungle teal
+storm teal
+grey teal
+blue-grey teal
+green-grey teal
+cyan
+pure cyan
+bright cyan
+light cyan
+pale cyan
+dark cyan
+deep cyan
+electric cyan
+neon cyan
+fluorescent cyan
+aqua cyan
+blue cyan
+green cyan
+cyan blue
+cyan green
+sky cyan
+ice cyan
+frost cyan
+arctic cyan
+marine cyan
+azure cyan
+jade
+jade green
+jade blue
+imperial jade
+pale jade
+dark jade
+deep jade
+celadon
+pale celadon
+dark celadon
+grey celadon
+green celadon
+blue celadon
+sea glass
+sea glass green
+sea glass blue
+sea glass grey
+sea glass turquoise
+mineral green
+mineral blue
+mineral turquoise
+glacier green
+glacier blue
+ice green
+ice blue
+ice turquoise
+arctic green
+arctic blue
+arctic turquoise
+sage
+pale sage
+light sage
+dark sage
+deep sage
+grey sage
+silver sage
+green sage
+blue sage
+olive sage
+dried sage
+eucalyptus
+pale eucalyptus
+dark eucalyptus
+eucalyptus green
+eucalyptus grey
+laurel
+laurel green
+bay leaf
+bay leaf green
+willow
+willow green
+lichen
+lichen green
+moss
+moss green
+dark moss
+olive moss
+fern
+fern green
+pine
+pine green
+spruce
+spruce green
+fir green
+evergreen
+deep evergreen
+dark evergreen
+conifer green
+cedar green
+juniper green
+cypress green
+myrtle green
+bottle green
+emerald
+pale emerald
+dark emerald
+deep emerald
+bright emerald
+electric emerald
+imperial emerald
+forest emerald
+malachite
+peridot
+peridot green
+aventurine
+aventurine green
+amazonite
+amazonite green
+chrysoprase
+chrysoprase green
+serpentine green
+jadeite green
+nephrite green
+tourmaline green
+green tourmaline
+tsavorite green
+chrome green
+chromium green
+viridian
+deep viridian
+pale viridian
+hooker's green
+sap green
+terre verte
+veronese green
+Scheele's green
+Paris green
+arsenic green
+emerald oxide green
+copper green
+oxidised green
+oxidized green
+chlorophyll green
+phthalo green
+phosphor green
+radioactive green
+toxic green
+slime
+slime green
+acid green
+electric lime
+lime
+lime green
+pale lime
+light lime
+dark lime
+deep lime
+bright lime
+neon lime
+fluorescent lime
+key lime
+key lime green
+lemon-lime
+chartreuse
+pale chartreuse
+dark chartreuse
+bright chartreuse
+electric chartreuse
+yellow chartreuse
+green chartreuse
+olive chartreuse
+spring green
+pale spring green
+dark spring green
+bright spring green
+neon spring green
+pastel spring green
+mint green
+sea green
+dark sea green
+light sea green
+medium sea green
+pale sea green
+bright sea green
+shamrock green
+clover green
+grass green
+leaf green
+apple green
+pear green
+pistachio green
+avocado green
+artichoke green
+celery green
+asparagus green
+pea green
+green bean
+green olive
+pickle green
+cucumber green
+wasabi green
+matcha green
+tea green
+bamboo green
+palm green
+cactus green
+algae green
+kelp green
+seaweed green
+swamp green
+marsh green
+bog green
+muddy green
+earth green
+dusty green
+muted green
+smoky green
+grey-green
+gray-green
+blue-green
+yellow-green
+olive green
+brown-green
+black-green
+white-green
+pale green
+pastel green
+fluorescent green
+neon green
+electric green
+deep jungle green
+midnight green
+malachite green
+peacock green
+billiard green
+pool table green
+bottle green
+racing green
+British racing green
+uniform green
+military green
+army green
+field green
+rifle green
+hunter green
+loden green
+feldgrau
+khaki green
+olive drab
+drab green
+verdigris
+patina green
+verdant green
+blue
+sky blue
+royal blue
+navy blue
+midnight blue
+ultramarine blue
+cobalt blue
+cerulean blue
+azure blue
+sapphire blue
+indigo blue
+Prussian blue
+Persian blue
+Egyptian blue
+Maya blue
+French blue
+Oxford blue
+Yale blue
+Carolina blue
+Dodger blue
+Delft blue
+Wedgwood blue
+Cornflower blue
+periwinkle blue
+powder blue
+baby blue
+ice blue
+glacier blue
+arctic blue
+steel blue
+slate blue
+denim blue
+jean blue
+cadet blue
+air force blue
+smoky blue
+dusty blue
+muted blue
+washed blue
+faded blue
+pastel blue
+pale blue
+light blue
+medium blue
+dark blue
+deep blue
+bright blue
+electric blue
+neon blue
+fluorescent blue
+cyan blue
+aqua blue
+teal blue
+petrol blue
+ocean blue
+deep ocean blue
+marine blue
+naval blue
+Atlantic blue
+Pacific blue
+Mediterranean blue
+Caribbean blue
+Bermuda blue
+lagoon blue
+pool blue
+tropical blue
+peacock blue
+mineral blue
+storm blue
+rain blue
+cloud blue
+mist blue
+fog blue
+smoke blue
+haze blue
+shadow blue
+twilight blue
+dusk blue
+dawn blue
+moonlight blue
+midnight sapphire
+deep sapphire
+royal sapphire
+blue topaz
+blue zircon
+lapis lazuli
+lapis blue
+cobalt
+ultramarine
+cerulean
+azure
+Prussian blue
+indigo
+deep indigo
+dark indigo
+electric indigo
+soft indigo
+denim
+bluebell blue
+bluebonnet blue
+gentian blue
+lobelia blue
+hyacinth blue
+iris blue
+hydrangea blue
+bellflower blue
+forget-me-not blue
+robin's egg blue
+iceberg blue
+blue-grey
+blue-gray
+grey-blue
+gray-blue
+blue-black
+blue-violet
+violet-blue
+greenish blue
+blackened blue
+inky blue
+ink blue
+sailor blue
+workwear blue
+uniform blue
+cornflower
+periwinkle
+delft
+Wedgwood
+sapphire
+lapis lazuli
+amethyst
+violet
+true violet
+pure violet
+bright violet
+light violet
+pale violet
+dark violet
+deep violet
+royal violet
+electric violet
+neon violet
+fluorescent violet
+soft violet
+dusty violet
+muted violet
+smoky violet
+grey violet
+gray violet
+blue violet
+red violet
+purple violet
+lavender violet
+orchid violet
+heliotrope violet
+iris violet
+mauve violet
+pastel violet
+violet-blue
+violet-red
+ultraviolet
+UV violet
+electric ultraviolet
+deep ultraviolet
+purple
+lilac
+lavender
+mauve
+orchid
+plum
+eggplant
+aubergine
+grape
+mulberry
+boysenberry
+blackberry
+damson
+fig purple
+raisin purple
+wine purple
+amethyst purple
+royal purple
+imperial purple
+Tyrian purple
+Byzantium purple
+Persian purple
+heliotrope
+wisteria
+heather
+thistle
+iris
+periwinkle
+lilac grey
+lavender grey
+lavender blue
+lavender blush
+mauve taupe
+purple taupe
+purple-grey
+purple-gray
+blue-purple
+red-purple
+pink-purple
+brown-purple
+black-purple
+grey-purple
+gray-purple
+soft purple
+dusty purple
+smoky purple
+muted purple
+pastel purple
+pale purple
+deep purple
+dark purple
+bright purple
+rich purple
+electric purple
+neon purple
+fluorescent purple
+grape purple
+royal amethyst
+orchid purple
+violet purple
+plum purple
+wine purple
+berry purple
+eggplant purple
+aubergine purple
+mulberry purple
+blackberry purple
+boysenberry purple
+damson purple
+raisin purple
+fig purple
+dark grape
+concord grape
+grape skin purple
+royal purple
+imperial purple
+Tyrian purple
+Byzantium
+Byzantine purple
+bishop's purple
+cardinal purple
+regal purple
+imperial violet
+royal violet
+monarch purple
+majestic purple
+velvet purple
+deep velvet purple
+cosmic purple
+space purple
+galaxy purple
+nebula purple
+ultraviolet purple
+amethyst
+deep amethyst
+pale amethyst
+dark amethyst
+orchid
+dark orchid
+medium orchid
+wild orchid
+royal orchid
+lavender
+deep lavender
+pale lavender
+frost lavender
+smoky lavender
+lilac
+deep lilac
+pale lilac
+dusty lilac
+mauve
+deep mauve
+pale mauve
+dusty mauve
+antique mauve
+French mauve
+heliotrope
+deep heliotrope
+pale heliotrope
+wisteria
+deep wisteria
+heather
+dark heather
+thistle
+deep thistle
+iris purple
+purple iris
+violet iris
+plum
+deep plum
+dark plum
+pale plum
+dusty plum
+black plum
+wine plum
+eggplant
+aubergine
+mulberry
+deep mulberry
+dark mulberry
+boysenberry
+blackberry
+damson
+fig
+raisin
+grape
+magenta
+pure magenta
+bright magenta
+deep magenta
+dark magenta
+electric magenta
+neon magenta
+fluorescent magenta
+hot magenta
+fuchsia
+deep fuchsia
+dark fuchsia
+bright fuchsia
+electric fuchsia
+neon fuchsia
+cerise
+amaranth
+red-violet
+violet-red
+pink-purple
+purple-pink
+raspberry purple
+orchid pink
+magenta pink
+carnation purple
+red
+pink
+pink-red
+wine
+wine purple
+berry
+berry purple
+cranberry purple
+currant purple
+blackcurrant purple
+elderberry purple
+mulberry wine
+chocolate purple
+brown-purple
+red-brown
+orange-brown
+yellow-brown
+green-brown
+olive-brown
+grey-brown
+black-brown
+cream
+ivory
+beige
+ecru
+oatmeal
+linen
+parchment
+bone
+eggshell
+vanilla
+champagne
+pearl
+alabaster
+porcelain
+chalk
+milk
+buttermilk
+custard
+buttercream
+cream cheese
+whipped cream
+ivory cream
+antique cream
+warm cream
+cool cream
+pale cream
+yellow cream
+pink cream
+grey cream
+vanilla cream
+almond cream
+coconut cream
+oat cream
+linen cream
+parchment cream
+bone cream
+champagne cream
+butter yellow
+vanilla yellow
+ivory white
+bone white
+oyster white
+shell white
+seashell white
+pearl white
+mother-of-pearl white
+opal white
+moonstone white
+alabaster
+marble white
+porcelain white
+china white
+chalk white
+gypsum white
+plaster white
+limestone white
+salt white
+sugar white
+snow
+ice white
+frost white
+glacier white
+arctic white
+cloud white
+mist white
+fog white
+smoke white
+ash white
+silver white
+platinum white
+titanium white
+zinc white
+lead white
+antique white
+vintage white
+warm white
+cool white
+neutral white
+soft white
+pure white
+bright white
+off-white
+grey-white
+gray-white
+blue-white
+green-white
+pink-white
+yellow-white
+brown-white
+peach
+pale peach
+light peach
+dark peach
+deep peach
+soft peach
+dusty peach
+muted peach
+pastel peach
+peach beige
+peach pink
+peach orange
+peach cream
+peach skin
+apricot
+pale apricot
+light apricot
+dark apricot
+deep apricot
+apricot beige
+apricot orange
+apricot yellow
+nectarine
+mango
+papaya
+persimmon
+salmon
+pale salmon
+light salmon
+dark salmon
+deep salmon
+salmon pink
+salmon orange
+salmon beige
+coral
+pale coral
+light coral
+dark coral
+deep coral
+bright coral
+dusty coral
+muted coral
+coral pink
+coral red
+coral orange
+coral peach
+burnt coral
+rose
+pale rose
+light rose
+dark rose
+deep rose
+dusty rose
+antique rose
+old rose
+muted rose
+soft rose
+warm rose
+cool rose
+rose beige
+rose taupe
+rose brown
+rose pink
+rose red
+rose purple
+rose grey
+rosewood
+rosewood brown
+rosewood red
+rosewood pink
+rosewood purple
+tea rose
+tea rose pink
+wild rose
+dogwood rose
+English rose
+Persian rose
+Turkish rose
+French rose
+dusty rose
+rose quartz
+pink quartz
+quartz pink
+rhodonite pink
+rhodonite red
+ruby red
+garnet red
+spinell red
+spinel red
+almandine red
+carmine
+cochineal red
+kermes red
+alizarin crimson
+madder red
+Turkey red
+Venetian red
+Pompeian red
+Persian red
+Chinese red
+Indian red
+Japanese red
+Nile red
+Sangria red
+Sangria
+merlot
+cabernet
+burgundy
+bordeaux
+claret
+port red
+oxblood
+black cherry
+dark cherry
+cherry cola brown
+red wine
+mulled wine
+cranberry
+currant
+blackcurrant
+raspberry
+dark raspberry
+red berry
+strawberry
+wild strawberry
+lingonberry
+goji berry red
+pomegranate
+red plum
+blood orange
+dragon fruit pink
+watermelon
+guava pink
+lychee pink
+hibiscus red
+hibiscus pink
+rosehip red
+geranium red
+poppy red
+tulip red
+carnation red
+amaryllis red
+begonia red
+petunia red
+zinnia red
+dahlia red
+peony red
+camellia red
+anthurium red
+flame
+fire red
+ember red
+lava red
+magma red
+volcanic red
+molten red
+inferno red
+flare red
+signal red
+warning red
+safety red
+stop-sign red
+traffic red
+emergency red
+neon red
+fluorescent red
+electric red
+laser red
+infrared red
+orange
+tangerine
+mandarin
+clementine
+persimmon
+pumpkin
+carrot
+papaya
+mango
+apricot
+peach
+nectarine
+satsuma orange
+blood orange
+burnt orange
+rust orange
+copper orange
+terracotta
+cinnamon
+ginger
+spice
+saffron
+amber
+honey
+butterscotch
+caramel
+toffee
+ochre
+sienna
+coral orange
+flame orange
+ember orange
+sunset orange
+traffic orange
+safety orange
+neon orange
+fluorescent orange
+electric orange
+acid orange
+bright orange
+deep orange
+dark orange
+pale orange
+light orange
+soft orange
+muted orange
+dusty orange
+pastel orange
+earthy orange
+red-orange
+yellow-orange
+orange-red
+orange-yellow
+yellow-orange
+golden orange
+copper orange
+metallic orange
+bronze orange
+rust red
+rust brown
+red ochre
+yellow ochre
+burnt sienna
+raw sienna
+burnt umber
+raw umber
+sepia
+bistre
+umber
+sienna
+ochre
+buff
+tan
+camel
+fawn
+sand
+beige
+taupe
+greige
+khaki
+olive
+brown
+chocolate
+coffee
+cocoa
+caramel
+toffee
+cinnamon
+nutmeg
+chestnut
+mahogany
+walnut
+pecan
+hazelnut
+almond
+acorn
+oak
+teak
+cedar
+sandalwood
+rosewood
+maple
+birch
+beech
+ash
+pine
+driftwood
+bark
+soil
+earth
+clay
+mud
+peat
+mushroom
+putty
+stone
+granite
+limestone
+sandstone
+slate
+flint
+smoke
+ash
+charcoal
+graphite
+iron
+steel
+lead
+gunmetal
+pewter
+nickel
+chrome
+titanium
+platinum
+palladium
+silver
+gold
+copper
+bronze
+brass
+zinc
+tin
+mercury
+cobalt
+ultramarine
+cerulean
+azure
+sapphire
+lapis lazuli
+indigo
+amethyst
+violet
+jade
+emerald
+malachite
+peridot
+aventurine
+amazonite
+turquoise
+aquamarine
+chrysoprase
+chrysocolla
+lapis
+onyx
+obsidian
+jet
+hematite
+magnetite
+pyrite
+chalcopyrite
+sulphur
+sulfur
+orpiment
+realgar
+cinnabar
+vermilion
+ochre
+sienna
+umber
+sepia
+bistre
+verdigris
+patina
+alizarin
+carmine
+cochineal
+madder
+indigo dye
+woad blue
+Prussian blue
+Egyptian blue
+Maya blue
+Chinese blue
+Persian blue
+Tyrian purple
+royal purple
+Byzantium purple
+Naples yellow
+Indian yellow
+cadmium yellow
+cadmium orange
+cadmium red
+cadmium green
+cobalt blue
+cobalt violet
+cobalt green
+cobalt turquoise
+cerulean blue
+ultramarine violet
+French ultramarine
+phthalo blue
+phthalo green
+quinacridone magenta
+quinacridone rose
+quinacridone violet
+dioxazine purple
+perylene red
+perylene maroon
+perylene green
+naphthol red
+pyrrole red
+benzimidazolone yellow
+nickel azo yellow
+Hansa yellow
+azo yellow
+arylide yellow
+indanthrone blue
+anthraquinone blue
+indigo carmine
+manganese blue
+manganese violet
+manganese green
+chrome yellow
+chrome orange
+chrome green
+chromium oxide green
+viridian green
+copper resinate green
+Scheele's green
+Paris green
+arsenic green
+terre verte
+veronese green
+hooker's green
+sap green
+bone black
+ivory black
+lamp black
+vine black
+Mars black
+carbon black
+titanium white
+zinc white
+lead white
+flake white
+Chinese white
+silver white
+warm grey
+cool grey
+neutral grey
+blue-grey
+green-grey
+red-grey
+yellow-grey
+purple-grey
+pink-grey
+brown-grey
+taupe-grey
+slate-grey
+pewter-grey
+ash-grey
+smoke-grey
+storm-grey
+cloud-grey
+fog-grey
+mist-grey
+stone-grey
+granite-grey
+cement-grey
+concrete-grey
+mushroom-grey
+dove-grey
+pigeon-grey
+elephant-grey
+mouse-grey
+wolf-grey
+seal-grey
+shark-grey
+whale-grey
+dolphin-grey
+raven-grey
+silver-grey
+platinum-grey
+gunmetal-grey
+graphite-grey
+charcoal-grey
+iron-grey
+steel-grey
+lead-grey
+zinc-grey
+tin-grey
+mercury-grey
+aluminium-grey
+aluminum-grey
+nickel-grey
+chrome-grey
+titanium-grey
+pearl-grey
+moonstone-grey
+cloud-grey
+rain-grey
+storm-cloud grey
+shadow-grey
+smoke-black
+ash-black
+charcoal-black
+blue-black
+green-black
+brown-black
+purple-black
+red-black
+warm-black
+cool-black
+soft-black
+matte-black
+gloss-black
+velvet-black
+satin-black
+onyx-black
+obsidian-black
+jet-black
+pitch-black
+coal-black
+ink-black
+raven-black
+crow-black
+panther-black
+midnight-black
+deep-space black
+pure-white
+snow-white
+ice-white
+frost-white
+glacier-white
+arctic-white
+cloud-white
+mist-white
+fog-white
+chalk-white
+bone-white
+ivory-white
+pearl-white
+alabaster-white
+porcelain-white
+milk-white
+cream-white
+linen-white
+oyster-white
+shell-white
+seashell-white
+moonstone-white
+opal-white
+platinum-white
+silver-white
+titanium-white
+zinc-white
+lead-white
+antique-white
+vintage-white
+warm-white
+cool-white
+soft-white
+bright-white
+neutral-white
+pale-white
+off-white
+eggshell-white
+parchment-white
+vanilla-white
+champagne-white
+buttermilk-white
+coconut-white
+sugar-white
+salt-white
+marble-white
+china-white
+porcelain
+alabaster
+ivory
+bone
+eggshell
+pearl
+oyster
+shell
+seashell
+opal
+moonstone
+platinum
+silver
+gold
+copper
+bronze
+brass
+pewter
+gunmetal
+graphite
+charcoal
+slate
+stone
+sand
+clay
+earth
+moss
+forest
+ocean
+sky
+ice
+glacier
+arctic
+midnight
+twilight
+dusk
+dawn
+storm
+smoke
+ash
+mist
+fog
+cloud
+shadow
+ink
+velvet
+satin
+silk
+linen
+wool
+leather
+suede
+denim
+canvas
+felt
+cotton
+flannel
+tweed
+corduroy
+velour
+velvet red
+velvet blue
+velvet green
+velvet purple
+velvet black
+velvet brown
+velvet burgundy
+velvet plum
+velvet navy
+velvet teal
+velvet emerald
+velvet ruby
+velvet sapphire
+velvet amethyst
+velvet rose
+velvet charcoal
+velvet ivory
+velvet cream
+velvet gold
+velvet silver
+satin red
+satin blue
+satin green
+satin purple
+satin black
+satin white
+satin brown
+satin burgundy
+satin navy
+satin teal
+satin emerald
+satin ruby
+satin sapphire
+satin amethyst
+satin rose
+satin charcoal
+satin ivory
+satin cream
+satin gold
+satin silver
+silk red
+silk blue
+silk green
+silk purple
+silk black
+silk white
+silk brown
+silk burgundy
+silk navy
+silk teal
+silk emerald
+silk ruby
+silk sapphire
+silk amethyst
+silk rose
+silk charcoal
+silk ivory
+silk cream
+silk gold
+silk silver
+leather brown
+leather tan
+leather black
+leather red
+leather burgundy
+leather cognac
+leather chestnut
+leather caramel
+leather camel
+leather cream
+leather ivory
+leather grey
+leather navy
+leather olive
+leather green
+leather blue
+leather white
+suede brown
+suede tan
+suede black
+suede grey
+suede beige
+suede camel
+suede cognac
+suede chocolate
+suede burgundy
+suede navy
+suede olive
+suede green
+suede blue
+suede red
+suede cream
+suede ivory
+denim blue
+dark denim
+light denim
+washed denim
+faded denim
+raw denim
+indigo denim
+black denim
+grey denim
+white denim
+green denim
+brown denim
+olive denim
+charcoal denim
+navy denim
+stonewashed blue
+acid-wash blue
+distressed blue
+vintage denim blue
+powder blue denim
+midnight denim
+workwear blue
+uniform blue

@@ -1,0 +1,41 @@
+standing relaxed with most of her weight settled onto one hip, one knee slightly bent, one hand tucked into a pocket while the other hangs naturally at her side while looking {look_direction}
+standing casually with her feet slightly apart, shoulders loose, both arms hanging comfortably with her fingers relaxed while looking {look_direction}
+standing with one leg straight and the other bent slightly inward, arms loosely folded across her stomach and chin tilted down while looking {look_direction}
+standing with her weight resting heavily on one leg, the opposite foot angled outward, one hand resting loosely against her thigh while looking {look_direction}
+standing with both hands buried deep in her pockets, shoulders relaxed and slightly rounded, feet positioned naturally apart while looking {look_direction}
+standing casually with one foot turned outward and the other planted straight ahead, one hand resting on her hip while the other hangs loose while looking {look_direction}
+standing with her ankles loosely crossed, one shoulder dropped lower than the other, arms hanging comfortably at her sides while looking {look_direction}
+standing with one knee slightly bent and her hip pushed outward, fingertips hooked casually into the waistband of her trousers while looking {look_direction}
+standing with her feet close together, shoulders relaxed, hands loosely clasped in front of her waist while looking {look_direction}
+standing with one hand resting against the back of her neck while the other hangs loosely beside her thigh while looking {look_direction}
+standing with both arms relaxed behind her back, fingers loosely interlaced, weight shifted comfortably from one foot to the other while looking {look_direction}
+standing with her hands resting lightly on her hips, elbows angled outward, one knee relaxed while the other leg bears her weight while looking {look_direction}
+standing with her weight centered evenly over both feet, arms hanging naturally, head tilted slightly to one side while looking {look_direction}
+standing casually with her thumbs hooked into her belt loops and the rest of her fingers resting against her hips while looking {look_direction}
+standing with one hand loosely gripping her opposite wrist in front of her body, shoulders relaxed and feet planted comfortably apart while looking {look_direction}
+standing nervously with her feet close together, fingers intertwined in front of her waist and shoulders slightly hunched while looking {look_direction}
+standing awkwardly with one foot turned inward, hands clasped together and gaze lowered toward the floor while looking {look_direction}
+standing fidgeting with the hem of her clothing, weight shifting nervously between her feet and shoulders slightly raised while looking {look_direction}
+standing with both hands clasped tightly behind her back, one knee turned inward and gaze directed uncertainly to the side
+standing with her arms folded loosely across her stomach, shoulders drawn inward and feet positioned close together while looking {look_direction}
+standing nervously with one hand touching the opposite elbow, head tilted downward and weight resting on one leg while looking {look_direction}
+standing with her fingers nervously intertwined, elbows tucked close to her body and chin lowered while looking {look_direction}
+standing uncertainly with one foot half-stepping backward, shoulders tense and hands hovering near her waist while looking {look_direction}
+standing with one hand gripping her opposite wrist, the other arm folded across her body and gaze avoiding direct eye contact
+standing stiffly with her hands held together in front of her, knees slightly bent and head turned away
+standing with her upper body leaning slightly forward, hands resting loosely behind her back and head tilted with curiosity
+standing on the balls of her feet with her torso leaning forward, eyes fixed intently on something in front of her
+standing with her hands clasped behind her back, chin tilted downward and head cocked inquisitively to one side
+standing with one hand resting beneath her chin, opposite arm folded across her waist and one hip shifted outward
+standing leaning forward slightly with both hands resting on her knees, eyes focused closely on something below
+standing with her head tilted sharply to one side, arms hanging loosely and eyebrows raised in interest
+standing with one hand cupped near her ear, head turned toward a distant sound and feet planted firmly
+standing with her hands resting lightly on her thighs, torso angled forward and gaze focused intently ahead
+standing with one foot slightly forward, shoulders leaning toward the subject of her attention and arms relaxed while looking {look_direction}.
+standing relaxed with most of her weight settled onto one hip, one knee slightly bent, one hand tucked near her waist while the other hangs naturally at her hip while looking {look_direction}
+standing with one leg straight and the other bent slightly inward, arms loosely folded across her stomach and chin tilted down while looking {look_direction}
+standing with one hand resting against the back of her neck while the other hangs loosely beside her thigh while looking {look_direction}
+standing with both arms relaxed behind her back, fingers loosely interlaced, weight shifted comfortably from one foot to the other while looking {look_direction} 
+standing fidgeting with the hem of her clothing, weight shifting nervously between her feet and shoulders slightly raised while looking {look_direction}
+standing with her upper body leaning slightly forward, hands resting loosely behind her back and head tilted with curiosity
+standing with one foot slightly forward, shoulders leaning toward the subject of her attention and arms relaxed while looking {look_direction}

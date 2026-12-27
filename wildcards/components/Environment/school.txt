@@ -1,0 +1,6 @@
+school gym
+school cafetaria
+school field
+school library
+school classroom
+school office

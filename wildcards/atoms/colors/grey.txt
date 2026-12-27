@@ -1,0 +1,43 @@
+grey
+light grey
+pale grey
+medium grey
+dark grey
+charcoal grey
+slate grey
+steel grey
+iron grey
+ash grey
+smoke grey
+stone grey
+pebble grey
+dove grey
+cloud grey
+mist grey
+fog grey
+storm grey
+graphite grey
+gunmetal grey
+pewter grey
+flint grey
+cement grey
+concrete grey
+mushroom grey
+warm grey
+cool grey
+blue-grey
+green-grey
+brown-grey
+taupe grey
+greige
+silver grey
+platinum grey
+lead grey
+battleship grey
+cadet grey
+feldgrau
+gainsboro
+dim grey
+light slate grey
+slate grey
+dark slate grey

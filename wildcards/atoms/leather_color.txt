@@ -1,0 +1,9 @@
+black
+brown
+tan
+grey
+snake
+alligator
+bright red
+dark red
+navy blue

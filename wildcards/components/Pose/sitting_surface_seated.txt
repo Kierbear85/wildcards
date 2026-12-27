@@ -1,0 +1,130 @@
+a {environmental_mats} chair
+a park bench
+a low wall
+a {environmental_mats} bench
+a sturdy crate
+a broad windowsill
+a low {environmental_mats} barrier
+a bed
+a low stone wall
+a wooden crate
+a concrete ledge
+a windowsill
+a staircase
+the edge of a table
+the edge of a countertop
+a rooftop parapet
+a fallen log
+a large concrete planter
+a floor cushion
+a wooden chest
+a storage trunk
+a wooden barrel
+a hay bale
+a stack of wooden pallets
+a tree stump
+a large boulder
+a flat rock
+a concrete block
+a stack of bricks
+a wooden pallet
+a workbench
+a desk
+a dining table
+a coffee table
+a kitchen island
+a bedside table
+a dresser
+a sturdy cabinet
+a fireplace hearth
+a broad stone step
+a staircase landing
+a balcony ledge
+a low retaining wall
+a fountain rim
+a statue pedestal
+a garden wall
+a bridge parapet
+a loading dock
+a truck tailgate
+a car bonnet
+a car boot
+a vehicle's back seat
+a motorcycle seat
+a wheelbarrow
+a garden cart
+a picnic table
+an examination table
+a weightlifting bench
+a massage table
+a single mattress
+a futon
+a daybed
+a hospital bed
+a rubble pile 
+a wide staircase made of translucent material
+a massive iron I-beam
+a stack of metal cargo crates
+a thick industrial pipe
+a reinforced steel railing
+a large engine casing
+a concrete barrier
+a broad windowsill
+a stack of wooden pallets
+a low stone wall
+a metal shipping container
+a large cable spool
+a heavy machinery housing
+a pile of rubble
+a fallen tree trunk
+a massive tree root
+a large boulder
+a smooth rock outcrop
+a stone fountain rim
+a broad staircase
+a raised platform
+a concrete plinth
+a structural support beam
+a wide ventilation duct
+a decommissioned robot
+a large metal gear
+a discarded vehicle chassis
+a spacecraft landing strut
+a curved section of hull plating
+a stack of server racks
+a large cylindrical tank
+a reinforced equipment case
+a low maintenance console
+a cargo loading platform
+a wide metal catwalk railing
+a fallen stone pillar
+a giant fossilized bone
+a crystalline rock formation
+a smooth alien monolith
+a massive mushroom-shaped growth
+a broad alien root
+a futuristic planter
+a sculpted architectural ledge
+a raised garden bed
+a low retaining wall
+a large industrial drum
+a stack of supply containers
+a deactivated robotic arm
+a thick bundle of cables
+a large ventilation fan housing
+a broad metal hatch
+a reinforced airlock threshold
+a giant mechanical joint
+a large reactor housing
+a curved observation deck ledge
+a floating platform
+a broad piece of collapsed machinery
+a fallen statue
+a large mineral formation
+a low holographic display pedestal
+a giant spacecraft engine nozzle
+a heavy-duty workbench
+a wide window frame
+a large exposed conduit
+a derelict escape pod
+a suspended garden planter

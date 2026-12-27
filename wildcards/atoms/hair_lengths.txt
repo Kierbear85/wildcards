@@ -1,0 +1,5 @@
+short
+medium
+shoulder-length
+long
+waist-length

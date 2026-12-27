@@ -1,0 +1,23 @@
+10|no glasses
+1|classic clear-lens glasses
+1|thick-rimmed glasses
+1|rimless glasses
+1|semi-rimless glasses
+1|wire-frame glasses
+1|classic black sunglasses
+1|oversized dark sunglasses
+1|aviator sunglasses
+1|wayfarer sunglasses
+1|round wire-rimmed glasses
+1|stylish cat-eye glasses
+1|rectangular frame glasses
+1|tortoiseshell frame glasses
+1|gold-framed reading glasses
+1|silver metallic frame glasses
+1|horn-rimmed glasses
+1|retro round glasses
+1|oval wire-frame glasses
+1|transparent clear-acrylic frame glasses
+1|narrow oval reading glasses
+1|tinted gradient sunglasses
+1|mirrored aviator sunglasses

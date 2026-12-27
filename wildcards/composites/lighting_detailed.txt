@@ -1,0 +1,1 @@
+{light_adjectives} {light_sources_detailed}

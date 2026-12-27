@@ -1,0 +1,2 @@
+It is mid-afternoon, with {day_weather} filtering down into the scene.
+The scene is set under a {day_sky} midday sky, casting {day_shadows} across the architecture.

@@ -1,0 +1,144 @@
+shopping center
+school
+open-air mall
+hangar bay
+city street
+suburban street
+suburban retail sector
+urban retail sector
+art gallery
+movie theater lobby
+video game arcade
+tavern
+pub
+club
+cafe
+library
+bookstore
+fast-food restaurant
+upscale restaurant
+town hall
+meeting room
+open-air market
+covered market
+boulevard
+street
+avenue
+promenade
+alleyway
+hallway
+passage
+games hall
+atrium
+gallery
+transport hub
+sidewalk
+courtyard
+ballroom
+museum
+arcade
+fair
+festival
+music festival
+parade
+outdoor concert 
+indoor concert 
+shopping center
+school
+open-air mall
+hangar bay
+city street
+suburban street
+suburban retail sector
+urban retail sector
+art gallery
+movie theater lobby
+video game arcade
+tavern
+pub
+club
+cafe
+library
+bookstore
+fast-food restaurant
+upscale restaurant
+town hall
+meeting room
+open-air market
+covered market
+boulevard
+street
+avenue
+promenade
+alleyway
+hallway
+passage
+games hall
+atrium
+gallery
+transport hub
+sidewalk
+courtyard
+ballroom
+museum
+arcade
+fair
+festival
+music festival
+parade
+outdoor concert 
+indoor concert 
+central financial district
+skyscraper canyon
+grand plaza
+municipal square
+elevated walkway
+overpass intersection
+cable-car terminal
+underground subway station
+grand central terminus
+commuter rail platform
+bus terminal
+stone bridge
+skyscraper observation deck
+shopping arcade
+open-air mall
+night market
+farmers market
+department store atrium
+underground mall
+auction house
+warehouse
+underground club
+casino floor
+bowling alley
+concert hall
+amphitheater
+museum rotunda
+archive
+vault
+diner counter
+social club library
+shipyard
+port terminal
+factory floor
+depot
+maintenance tunnel
+campus quad
+lecture hall
+high school hallway
+high school gym
+high school library
+crypt complex
+zen temple
+cathedral
+chapel
+cul-de-sac
+apartment balcony
+wharf
+courtyard
+country club
+country club pool area
+country club golf area
+country club bar area
+

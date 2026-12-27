@@ -1,0 +1,563 @@
+5|black hair
+5|jet black hair
+5|natural black hair
+5|soft black hair
+5|blue-black hair
+5|brown-black hair
+5|raven black hair
+5|inky black hair
+5|ebony black hair
+5|charcoal black hair
+5|natural dark brown hair
+5|dark brown hair
+5|deep brown hair
+5|medium brown hair
+5|light brown hair
+5|natural brown hair
+5|rich brown hair
+5|cool brown hair
+5|warm brown hair
+5|neutral brown hair
+5|ash brown hair
+5|dark ash brown hair
+5|medium ash brown hair
+5|light ash brown hair
+5|mushroom brown hair
+5|smoky brown hair
+5|taupe brown hair
+5|chocolate brown hair
+5|dark chocolate brown hair
+5|milk chocolate brown hair
+5|cocoa brown hair
+5|espresso brown hair
+5|coffee brown hair
+5|mocha brown hair
+5|chestnut brown hair
+5|dark chestnut hair
+5|light chestnut hair
+5|walnut brown hair
+5|hazelnut brown hair
+5|caramel brown hair
+5|toffee brown hair
+5|cinnamon brown hair
+5|maple brown hair
+5|mahogany brown hair
+5|reddish brown hair
+5|golden brown hair
+5|bronze brown hair
+5|copper brown hair
+5|amber brown hair
+5|honey brown hair
+5|ash brown hair
+5|beige brown hair
+5|mink brown hair
+5|sable brown hair
+5|dark auburn hair
+5|auburn hair
+5|light auburn hair
+5|rich auburn hair
+5|deep auburn hair
+5|natural auburn hair
+5|copper auburn hair
+5|golden auburn hair
+5|reddish auburn hair
+5|mahogany auburn hair
+5|chestnut auburn hair
+5|warm auburn hair
+5|muted auburn hair
+5|dark red hair
+5|natural red hair
+5|ginger hair
+5|natural ginger hair
+5|bright ginger hair
+5|light ginger hair
+5|dark ginger hair
+5|strawberry ginger hair
+5|copper ginger hair
+5|golden ginger hair
+5|red hair
+5|natural red hair
+5|bright red hair
+5|deep red hair
+5|dark red hair
+5|fiery red hair
+5|true red hair
+5|scarlet red hair
+5|crimson red hair
+5|ruby red hair
+5|cherry red hair
+5|wine red hair
+5|burgundy hair
+5|deep burgundy hair
+5|dark burgundy hair
+5|maroon hair
+5|oxblood hair
+5|merlot hair
+5|cabernet red hair
+5|sangria hair
+5|black cherry hair
+5|cherry cola hair
+5|raspberry red hair
+5|cranberry red hair
+5|carmine red hair
+5|cardinal red hair
+5|copper hair
+5|bright copper hair
+5|dark copper hair
+5|light copper hair
+5|deep copper hair
+5|natural copper hair
+5|penny copper hair
+5|burnt copper hair
+5|rose copper hair
+5|muted copper hair
+5|ginger copper hair
+5|golden copper hair
+5|copper orange hair
+5|copper red hair
+5|copper brown hair
+5|strawberry blonde hair
+5|dark strawberry blonde hair
+5|light strawberry blonde hair
+5|golden strawberry blonde hair
+5|copper strawberry blonde hair
+5|peach strawberry blonde hair
+5|rose strawberry blonde hair
+5|ginger blonde hair
+5|apricot blonde hair
+5|blonde hair
+5|natural blonde hair
+5|dark blonde hair
+5|medium blonde hair
+5|light blonde hair
+5|pale blonde hair
+5|bright blonde hair
+5|golden blonde hair
+5|warm blonde hair
+5|cool blonde hair
+5|neutral blonde hair
+5|ash blonde hair
+5|dark ash blonde hair
+5|medium ash blonde hair
+5|light ash blonde hair
+5|beige blonde hair
+5|champagne blonde hair
+5|honey blonde hair
+5|butter blonde hair
+5|buttery blonde hair
+5|caramel blonde hair
+5|toffee blonde hair
+5|wheat blonde hair
+5|sandy blonde hair
+5|oat blonde hair
+5|linen blonde hair
+5|vanilla blonde hair
+5|cream blonde hair
+5|pearl blonde hair
+5|ivory blonde hair
+5|silvery blonde hair
+3|icy blonde hair
+3|frosted blonde hair
+3|platinum blonde hair
+3|natural platinum blonde hair
+3|icy platinum blonde hair
+3|silver platinum blonde hair
+3|white blonde hair
+3|ice blonde hair
+3|polar blonde hair
+3|scandinavian blonde hair
+3|Nordic blonde hair
+3|bleach blonde hair
+3|bleached blonde hair
+3|white blonde hair
+3|pale golden blonde hair
+3|dark golden blonde hair
+3|honey gold blonde hair
+3|sun-kissed blonde hair
+3|dirty blonde hair
+3|dishwater blonde hair
+3|mousy blonde hair
+3|dark beige blonde hair
+3|mushroom blonde hair
+3|smoky blonde hair
+3|pearl ash blonde hair
+3|silver ash blonde hair
+3|champagne blonde hair
+3|rose blonde hair
+3|pink blonde hair
+3|peach blonde hair
+3|apricot blonde hair
+3|lavender blonde hair
+3|lilac blonde hair
+3|pastel blonde hair
+3|light brown blonde hair
+1|pink hair
+1|light pink hair
+1|pale pink hair
+1|baby pink hair
+1|pastel pink hair
+1|cotton candy pink hair
+1|bubblegum pink hair
+1|hot pink hair
+1|bright pink hair
+1|neon pink hair
+1|fluorescent pink hair
+1|electric pink hair
+1|deep pink hair
+1|dark pink hair
+1|dusty pink hair
+1|muted pink hair
+1|rose pink hair
+1|rose hair
+1|dusty rose hair
+1|antique rose hair
+1|blush pink hair
+1|ballet pink hair
+1|peach pink hair
+1|salmon pink hair
+1|coral pink hair
+1|watermelon pink hair
+1|strawberry pink hair
+1|raspberry pink hair
+1|fuchsia hair
+1|magenta hair
+1|deep magenta hair
+1|bright magenta hair
+1|dark magenta hair
+1|electric magenta hair
+1|cerise hair
+1|rose gold hair
+1|pink gold hair
+1|mauve pink hair
+1|mauve hair
+1|pink lilac hair
+1|pink lavender hair
+1|lavender hair
+1|light lavender hair
+1|pale lavender hair
+1|pastel lavender hair
+1|dusty lavender hair
+1|silver lavender hair
+1|smoky lavender hair
+1|dark lavender hair
+1|deep lavender hair
+1|lilac hair
+1|light lilac hair
+1|pale lilac hair
+1|pastel lilac hair
+1|dusty lilac hair
+1|dark lilac hair
+1|deep lilac hair
+1|purple hair
+1|light purple hair
+1|dark purple hair
+1|deep purple hair
+1|bright purple hair
+1|pastel purple hair
+1|electric purple hair
+1|neon purple hair
+1|violet hair
+1|light violet hair
+1|dark violet hair
+1|deep violet hair
+1|bright violet hair
+1|electric violet hair
+1|blue violet hair
+1|red violet hair
+1|indigo hair
+1|deep indigo hair
+1|blue-purple hair
+1|plum hair
+1|dark plum hair
+1|eggplant purple hair
+1|amethyst hair
+1|orchid hair
+1|mauve brown hair
+1|heather purple hair
+1|wisteria hair
+1|periwinkle hair
+1|blue hair
+1|light blue hair
+1|pale blue hair
+1|pastel blue hair
+1|baby blue hair
+1|powder blue hair
+1|sky blue hair
+1|ice blue hair
+1|icy blue hair
+1|silver blue hair
+1|smoky blue hair
+1|dusty blue hair
+1|muted blue hair
+1|steel blue hair
+1|slate blue hair
+1|denim blue hair
+1|dark blue hair
+1|deep blue hair
+1|navy blue hair
+1|midnight blue hair
+1|royal blue hair
+1|cobalt blue hair
+1|sapphire blue hair
+1|electric blue hair
+1|bright blue hair
+1|neon blue hair
+1|fluorescent blue hair
+1|cyan blue hair
+1|aqua blue hair
+1|turquoise blue hair
+1|teal blue hair
+1|petrol blue hair
+1|ocean blue hair
+1|cerulean blue hair
+1|cornflower blue hair
+1|periwinkle blue hair
+1|indigo blue hair
+1|Prussian blue hair
+1|blue-black hair
+1|midnight navy hair
+1|mermaid blue hair
+1|arctic blue hair
+1|glacier blue hair
+1|frost blue hair
+1|tiffany blue hair
+1|robin's egg blue hair
+1|green hair
+1|light green hair
+1|pale green hair
+1|pastel green hair
+1|mint green hair
+1|seafoam green hair
+1|sage green hair
+1|eucalyptus green hair
+1|olive green hair
+1|moss green hair
+1|forest green hair
+1|dark green hair
+1|deep green hair
+1|emerald green hair
+1|jade green hair
+1|teal green hair
+1|blue-green hair
+1|lime green hair
+1|bright green hair
+1|neon green hair
+1|fluorescent green hair
+1|electric green hair
+1|acid green hair
+1|chartreuse hair
+1|pistachio green hair
+1|celadon green hair
+1|avocado green hair
+1|shamrock green hair
+1|hunter green hair
+1|bottle green hair
+1|pine green hair
+1|sea green hair
+1|turquoise green hair
+1|aqua green hair
+1|petrol green hair
+1|muted green hair
+1|smoky green hair
+1|dusty green hair
+1|brown-green hair
+1|silver green hair
+1|yellow hair
+1|bright yellow hair
+1|pastel yellow hair
+1|pale yellow hair
+1|lemon yellow hair
+1|butter yellow hair
+1|canary yellow hair
+1|golden yellow hair
+1|neon yellow hair
+1|fluorescent yellow hair
+1|electric yellow hair
+1|acid yellow hair
+1|sulphur yellow hair
+1|saffron yellow hair
+1|mustard yellow hair
+1|gold hair
+1|golden hair
+1|light gold hair
+1|dark gold hair
+1|rose gold hair
+1|antique gold hair
+1|metallic gold hair
+1|champagne gold hair
+1|honey gold hair
+1|amber gold hair
+1|bronze gold hair
+1|yellow gold hair
+1|orange hair
+1|bright orange hair
+1|dark orange hair
+1|pastel orange hair
+1|neon orange hair
+1|fluorescent orange hair
+1|electric orange hair
+1|tangerine hair
+1|pumpkin orange hair
+1|carrot orange hair
+1|apricot orange hair
+1|peach orange hair
+1|coral orange hair
+1|burnt orange hair
+1|rust orange hair
+1|copper orange hair
+1|persimmon hair
+1|mango orange hair
+1|sunset orange hair
+1|flame orange hair
+1|amber hair
+1|honey hair
+1|saffron hair
+1|cinnamon orange hair
+1|peach hair
+1|light peach hair
+1|pale peach hair
+1|pastel peach hair
+1|peach blonde hair
+1|peach pink hair
+1|peach orange hair
+1|soft peach hair
+1|dusty peach hair
+1|apricot hair
+1|light apricot hair
+1|dark apricot hair
+1|rose peach hair
+1|coral peach hair
+1|salmon hair
+1|light salmon hair
+1|dark salmon hair
+1|coral hair
+1|light coral hair
+1|dark coral hair
+1|muted coral hair
+1|dusty coral hair
+1|brown hair with a reddish tone
+1|brown hair with a golden tone
+1|brown hair with a copper tone
+1|brown hair with an ash tone
+1|brown hair with a beige tone
+1|brown hair with a mahogany tone
+1|brown hair with a caramel tone
+1|brown hair with a chocolate tone
+1|brown hair with a chestnut tone
+1|brown hair with a cinnamon tone
+1|brown hair with a smoky tone
+1|blonde hair with a golden tone
+1|blonde hair with an ash tone
+1|blonde hair with a beige tone
+3|blonde hair with a pearl tone
+3|blonde hair with a champagne tone
+3|blonde hair with a honey tone
+3|blonde hair with a caramel tone
+3|blonde hair with a strawberry tone
+3|blonde hair with a copper tone
+3|blonde hair with a pink tone
+3|blonde hair with a peach tone
+3|blonde hair with a silver tone
+3|blonde hair with an icy tone
+2|red hair with a copper tone
+2|red hair with an auburn tone
+2|red hair with a burgundy tone
+2|red hair with a cherry tone
+2|red hair with a wine tone
+2|red hair with a scarlet tone
+2|red hair with a crimson tone
+2|red hair with a ginger tone
+2|red hair with a strawberry tone
+2|red hair with a mahogany tone
+2|red hair with a rose tone
+3|black hair with a blue tone
+3|black hair with a brown tone
+3|black hair with a violet tone
+3|black hair with a red tone
+3|black hair with a purple tone
+3|black hair with a charcoal tone
+3|black hair with an inky tone
+brown hair with a plum tone
+brown hair with a violet tone
+brown hair with a burgundy tone
+brown hair with a rose tone
+brown hair with a smoky tone
+brown hair with a silver tone
+brown hair with a mushroom tone
+auburn hair with a copper tone
+auburn hair with a golden tone
+auburn hair with a mahogany tone
+auburn hair with a chestnut tone
+auburn hair with a wine tone
+1|auburn hair with a cinnamon tone
+1|silver hair
+1|natural silver hair
+1|bright silver hair
+1|dark silver hair
+1|light silver hair
+1|metallic silver hair
+1|smoky silver hair
+1|ash silver hair
+1|pearl silver hair
+1|platinum silver hair
+1|steel silver hair
+1|silver grey hair
+1|silver white hair
+1|grey hair
+1|natural grey hair
+1|light grey hair
+1|dark grey hair
+1|medium grey hair
+1|ash grey hair
+1|smoky grey hair
+1|charcoal grey hair
+1|slate grey hair
+1|steel grey hair
+1|pewter grey hair
+1|graphite grey hair
+1|gunmetal grey hair
+1|silver grey hair
+1|blue grey hair
+1|lavender grey hair
+1|purple grey hair
+1|rose grey hair
+1|mushroom grey hair
+1|greige hair
+1|white hair
+1|natural white hair
+1|pure white hair
+1|snow white hair
+1|platinum white hair
+1|silver white hair
+1|pearl white hair
+1|ivory white hair
+1|cream white hair
+1|icy white hair
+1|frost white hair
+1|chalk white hair
+1|alabaster white hair
+1|bone white hair
+1|salt-and-pepper hair
+1|salt and pepper grey hair
+1|smoky white hair
+1|ash white hair
+1|pearl hair
+1|iridescent pearl-toned hair
+5|natural hair
+5|dark natural hair
+5|light natural hair
+warm-toned hair
+cool-toned hair
+neutral-toned hair
+ash-toned hair
+gold-toned hair
+copper-toned hair
+rose-toned hair
+beige-toned hair
+silver-toned hair
+smoky-toned hair
+muted-toned hair
+vivid-toned hair
+pastel-toned hair
+deep-toned hair
+rich-toned hair

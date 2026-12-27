@@ -1,0 +1,51 @@
+{colors} heels
+{colors} strappy heels
+stiletto heels
+{colors} stiletto heels
+chucks
+elegant strappy high-heeled sandals
+minimalist barely-there sandals
+chic velvet evening sandals
+intricate lace-up sandals
+luxurious silk strappy heels
+refined platform evening sandals
+modern sculptural heel sandals
+classic black satin sandals
+dramatic feather-trimmed sandals
+sophisticated open-toe heels
+elegant wrap-around sandals
+sleek suede strappy heels
+chic metallic block heels
+classic white leather sneakers
+retro-style canvas trainers
+modern minimalist low-top sneakers
+casual slip-on sneakers
+sporty knit upper sneakers
+effortless casual skate shoes
+lightweight athletic sneakers
+versatile neutral sneakers
+textured fabric sneakers
+minimalist high-top sneakers
+soft casual fabric trainers
+colorful statement sneakers
+classic canvas low-tops
+modern street-style sneakers
+cushioned everyday sneakers
+breathable summer trainers
+urban daily wear sneakers
+sleek performance-inspired sneakers
+simple relaxed-fit trainers
+classic pointed-toe leather pumps
+polished oxford lace-up shoes
+sleek black leather loafers
+professional almond-toe heels
+structured block-heel pumps
+understated patent leather flats
+minimalist slingback heels
+classic leather brogues
+refined corporate ankle boots
+polished kitten-heel pumps
+sleek leather mule shoes
+tall leather workboots
+leather legwraps
+10|{goth_shoes}

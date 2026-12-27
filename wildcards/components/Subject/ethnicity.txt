@@ -1,0 +1,17 @@
+european
+japanese
+chinese
+latina
+thai
+vietnamese
+polynesian
+persian
+french
+moroccan
+swedish
+german
+hawaiian
+singaporean
+mexican
+honduran
+venezuelan

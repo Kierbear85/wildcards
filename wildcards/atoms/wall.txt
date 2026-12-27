@@ -1,0 +1,18 @@
+10|weathered red brick
+10|graffiti-covered concrete
+8|distressed plaster with peeling paint
+8|grungy whitewashed brick
+8|smooth cast concrete
+6|steel-panelled
+6|corrugated metal with rust streaks
+6|dark slate stone
+5|moss-grown cobblestone
+5|matte black tiled subway
+4|cracked stucco
+4|industrial cinderblock
+4|weathered cedar wood plank
+3|polished marble
+3|scratched frosted glass
+2|raw sandstone block
+2|worn copper with green verdigris patina
+1|shattered mirror-tile

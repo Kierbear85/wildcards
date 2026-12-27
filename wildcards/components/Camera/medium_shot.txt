@@ -1,0 +1,3 @@
+medium shot from the waist up, {camera_medium}, {f_stop_medium}
+three-quarter editorial crop, {camera_medium}, {f_stop_medium}
+waist-level candid framing {camera_medium}, {f_stop_medium}

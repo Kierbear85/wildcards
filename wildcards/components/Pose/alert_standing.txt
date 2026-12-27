@@ -1,0 +1,23 @@
+standing in a low ready stance with feet spread wide, knees slightly bent, torso leaning subtly forward and hands hovering near waist height while looking {look_direction}.
+standing square in a defensive stance, knees unlocked, feet firmly planted and both hands held loosely in front of her body while looking {look_direction}.
+standing with one foot slightly behind the other, shoulders angled, elbows bent and hands positioned naturally near her centerline while looking {look_direction}.
+standing alert with her feet shoulder-width apart, knees slightly flexed and both arms relaxed but ready beside her torso while looking {look_direction}.
+standing in a compact fighting stance with one leg forward, the other braced behind her and both hands raised loosely near chest height while looking {look_direction}.
+standing with her weight on the balls of both feet, knees bent, shoulders forward and hands hanging ready in front of her while looking {look_direction}.
+standing sideways in a guarded stance, one foot leading, torso turned slightly and both hands held loosely near her waist while looking {look_direction}.
+standing with her legs spread into a stable stance, one hand hovering near her belt while the other hangs ready at her side while looking {look_direction}.
+standing braced with one foot forward and one foot back, torso angled toward the threat and both arms held slightly away from her body while looking {look_direction}.
+standing completely still in an alert posture, feet planted firmly, shoulders squared and head turned toward a distant sound while looking {look_direction}.
+standing with her body angled three-quarters away, one leg behind the other, arms loose and gaze fixed over her shoulder
+standing still with her head turned sharply to one side, shoulders remaining square while her arms hang naturally while looking {look_direction}.
+standing with her body facing forward while looking back over one shoulder, torso twisted slightly and feet planted
+standing mid-turn with one foot pivoted outward, torso rotating toward something behind her and one arm beginning to swing with the movement
+standing with her chin lowered as she studies something near her feet, shoulders slightly hunched and hands hanging loosely
+standing tall while looking upward into the distance, neck extended slightly and arms relaxed at her sides
+standing with her head tilted toward a distant sound, one hand resting near her waist while the other hangs naturally
+standing with her torso facing one direction while her gaze tracks something moving off to the side
+standing frozen in place with her eyes fixed on something in the distance, shoulders tense and fingers slightly curled
+standing while scanning the surroundings, head turned to one side and one hand shielding her eyes from the light
+standing with her gaze directed over her shoulder, one foot slightly behind the other and her torso twisted naturally
+standing with her head turned downward toward something in her hands, elbows tucked close to her body
+standing looking toward the sky with one hand raised above her brow to block the sun

@@ -1,0 +1,59 @@
+book
+cellphone
+communicator
+drink
+bottle
+mana bottle
+health bottle
+magazine
+gun
+flashlight
+keys
+wallet
+coffee mug
+apple
+pen
+notebook
+sunglasses
+lighter
+folded umbrella
+remote control
+camera
+handheld game console
+deck of cards
+hand sanitizer
+spray bottle
+datapad
+holo-projector
+laser pistol
+energy cell
+hacking spike
+scanner
+geiger counter
+stimpak
+plasma grenade
+universal translator
+magnetic grapple
+plasma torch
+dagger
+magic wand
+scroll
+compass
+spyglass
+small lantern
+pouch of coins
+skeleton key
+crystal orb
+pocket watch
+poison vial
+bell
+magnifying glass
+screwdriver
+wrench
+hammer
+walkie-talkie
+Swiss Army knife
+tape measure
+pliers
+flare
+lockpick set

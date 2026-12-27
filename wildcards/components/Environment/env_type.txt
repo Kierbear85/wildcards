@@ -1,0 +1,167 @@
+in a {genre} Residential street {TOD}
+in a {genre} Shopping district {TOD}
+in a {genre} Royal palace {TOD}
+in a {genre} City park {TOD}
+in a {genre} Mountain village {TOD}
+in a {genre} Underground market {TOD}
+in a {genre} Coastal settlement {TOD}
+in a {genre} Industrial complex {TOD}
+in a {genre} Ancient ruins {TOD}
+in a {genre} Space station {TOD}
+in a {genre} Magical academy {TOD}
+in a Forest clearing {TOD}
+in a {genre} City centre {TOD}
+in a {genre} Residential neighbourhood {TOD}
+in a {genre} Apartment complex {TOD}
+in a {genre} Town square {TOD}
+in a {genre} Pedestrian boulevard {TOD}
+in a {genre} Commercial waterfront {TOD}
+in a {genre} University campus {TOD}
+in a {genre} Railway station {TOD}
+in a {genre} Public library {TOD}
+in a {genre} Entertainment district {TOD}
+in a {genre} Rooftop terrace {TOD}
+in a {genre} Courtyard {TOD}
+in a {genre} Farming village {TOD}
+in a {genre} Countryside estate {TOD}
+in a {genre} Woodland village {TOD}
+in a {genre} Riverside settlement {TOD}
+in a {genre} Mountain monastery {TOD}
+in a {genre} Desert oasis {TOD}
+in a {genre} Tropical island {TOD}
+in a {genre} Fishing village {TOD}
+in a {genre} Vineyard {TOD}
+in a {genre} Botanical garden {TOD}
+in a {genre} Lakeside resort {TOD}
+in a {genre} Mountain pass {TOD}
+in a {genre} Marketplace {TOD}
+in a {genre} Shopping mall {TOD}
+in a {genre} Merchant quarter {TOD}
+in a {genre} Harbour district {TOD}
+in a {genre} Shipyard {TOD}
+in a {genre} Factory complex {TOD}
+in a {genre} Mining settlement {TOD}
+in a {genre} Warehouse district {TOD}
+in a {genre} Entertainment venue {TOD}
+in a {genre} Restaurant district {TOD}
+in a {genre} Trading outpost {TOD}
+in a {genre} Workshop quarter {TOD}
+in a {genre} Floating city {TOD}
+in a {genre} Underground kingdom {TOD}
+in a {genre} Royal garden {TOD}
+in a {genre} Wizarding quarter {TOD}
+in a {genre} Sacred sanctuary {TOD}
+in a {genre} Temple complex {TOD}
+in a {genre} Enchanted forest {TOD}
+in a {genre} Crystal cavern {TOD}
+in a {genre} Dragon's nesting grounds {TOD}
+in a {genre} Floating island {TOD}
+in a {genre} Frontier settlement {TOD}
+in a {genre} Astral observatory {TOD}
+in a {genre} Colony settlement {TOD}
+in a {genre} Orbital habit{TOD}
+in a {genre} Research facility {TOD}
+in a {genre} Spaceport {TOD}
+in a {genre} Terraforming station {TOD}
+in a {genre} Residential megastructure {TOD}
+in a {genre} Industrial megacity {TOD}
+in a {genre} Alien settlement {TOD}
+in a {genre} Military installation {TOD}
+in a {genre} Terraforming colony {TOD}
+in a {genre} Biodome {TOD}
+in a {genre} Transit hub {TOD}
+in a futuristic laboratory, sterile white composite walls, diagnostic bio-beds, holographic terminal screens, glass containment pods, overhead ventilation shafts
+in a ruined industrial complex, rusted steel girders, shattered concrete floors, exposed hanging cables, leaking steam pipes, atmospheric haze, rusted machinery
+in a space-station atrium, sprawling multi-story glass observation dome, towering hydroponic palm trees, curved white promenade balconies, view of distant Earth below
+in a dark underground station, exposed damp concrete walls, rusted magnetic levitation tracks, grimy metal support pillars, utility conduit cables
+in an abandoned shopping mall, shattered glass storefronts, overgrown mutated flora, faded store signs, cracked marble tile flooring, atmospheric dust
+in a dusty desert settlement, weather-beaten moisture evaporators, sun-bleached solar panels, makeshift corrugated metal shelters, swirling red dust storm
+in a cyberpunk megacity, towering brutalist skyscrapers, massive outdoor screen frames, rain-slicked metal walkways, tangled overhead conduit cables, multi-layered urban depth
+in an orbital station, massive curved glass observation windows showing black void, brushed titanium bulkheads, central control consoles, vacuum airlocks
+in an ancient alien jungle, towering strange flora, crystal-encrusted vines, massive spore pods, thick mist hovering over damp alien soil
+in a research facility, reinforced alloy bulkheads, pressurized containment glass, warning stripes on steel decking, diagnostic monitors, safety containment doors
+in a starship bridge, panoramic forward viewscreen showing space, banks of tactile control panels, captain's central command station, flight consoles
+in a terraforming colony, towering atmospheric processing spires venting steam, dusty planetary soil, heavy construction exosuits, modular habitations
+in a deep space outpost, cramped metal corridors, exposed hydraulic conduits, heavy airlock bulkheads, industrial metal grating floors
+in a robot factory, automated assembly arms, suspended chassis on overhead monorails, industrial steel flooring, hydraulic machinery
+in a neon metropolis, rain-slicked asphalt streets, advertising billboards, towering mega-corporation towers, flying vehicle lanes, urban catwalks
+in a virtual reality network, wireframe geometric architecture, floating crystalline void structures, grid floor, abstract data node clusters
+in an interstellar port, vast cavernous hangar bay, landing pads with sleek starships, floating cargo anti-gravity sleds, industrial loading cranes, thruster burn marks
+in a generation ship, massive sprawling interior biosphere, sky frame rig far above, tiered residential terracing, winding steel walkways, bio-domes
+in a lunar settlement, pressurized geodesic glass domes, grey regolith dust outside, earthrise on the horizon, sleek modular habitats
+in a martian colony, red dusty soil pressing against viewport windows, low-gravity transit tubes, bio-dome crop terraces, solar array fields
+in a quantum laboratory, floating containment spheres, particle beam conduits, laser arrays, high-tech server stacks, reflective polished black resin floors
+in an AI-controlled city, stark white geometric monoliths, seamless glass towers, automated drone swarms in formation, immaculate streets, smooth curved architecture
+in a post-scarcity utopia, sleek white organic architecture, cascading vertical gardens, solar-glass spires, pristine water channels, white stone walkways
+in an asteroid mining station, jagged raw iron-ore cavern walls, heavy industrial rock-crushing rigs, mineral dust, zero-gravity tether cables
+in an alien megastructure, colossal non-Euclidean metallic architecture, endless geometric corridors, scale-defying atmospheric depth, carved metallic alloy
+in a time dilation station, gravitational lensing distortion patterns, black hole event horizon visible through quartz viewports, heavy structural dampeners
+in an underwater research station, bioluminescent viewing domes, pressure-stressed titanium hulls, shimmering hydrothermal vents outside, dim emergency lighting, aquatic specimen tanks
+in a floating gas-giant harvester, massive atmospheric funnels, gale-force swirling yellow clouds, heavy suspension cables, pressurized catwalks, golden-hour storm backdrop
+in a derelict ghost ship, flickering emergency amber strobes, frost-covered bulkheads, frozen floating debris, silent corridors, dead main power grids
+in a biopunk cultivation nursery, pulsing organic incubation vats, twisting vascular pipes, amber nutrient fluid, low humming bio-reactors, fleshy textured walls
+in a subterranean smuggler den, hacked neon signs, makeshift scrap-metal scaffolding, dark cavernous tunnels, flickering plasma torches, crowded bazaar stalls
+in a deep ice-core station, thick translucent blue glacier walls, pressurized thermal tunnels, heavy drilling rigs, frost-rimed control panels, subterranean cavern shadows
+in a Dyson sphere interior sector, colossal solar-collecting mirror arrays, blinding stellar glare, vast curving metallic horizon, gravity-stabilized transport tubes
+in a maximum-security orbital prison, stark grey force-field cell doors, monotonous security alarms, heavy iron-plated walkways, automated defensive turret pods, cold sterile surveillance cameras
+in an underground cybernetic clinic, surgical robotic arms hanging from the ceiling, sterile blue LED lights, glass jars of biometric spare parts, blood-stained chrome operating tables
+in a crowded refugee transit camp, makeshift fabric tents, humming portable fusion generators, weary holographic manifest boards, muddy ground, armed security drones hovering overhead
+in an ancient elven sanctuary, towering golden mallorn trees, bioluminescent flora, shimmering crystal cascades, intricate white stone archways, soft atmospheric twilight
+in a ruined dragon lair, scorched stone walls, mountains of glinting gold coins, shattered dragon scales, smoldering obsidian pillars, lingering heat haze
+in a dark necromancer's tower, spiraling black basalt stairs, floating green soul-fire lanterns, ancient spellbooks on iron lecterns, cobwebbed alcoves, faint whisperings
+in an underground dwarven forge, colossal carved stone statues, channels of flowing molten magma, massive iron anvils, ringing hammer echoes, heavy soot and heat
+in an enchanted forest glade, ancient gnarled oak trees, floating wisps of blue light, velvety moss-covered boulders, crystal-clear natural pool, gentle morning mist
+in a sun-drenched desert oasis, towering date palms, turquoise mineral pool, sun-bleached sandstone ruins, woven silk awnings, swirling golden desert sand
+in a coastal pirate cove, jagged sea-cliff caverns, rotting wooden shipwrecks, flickering torchlight on wet rock, barnacle-encrusted treasure chests, salty ocean spray
+in a frozen mountain monastery, wind-whipped prayer flags, snow-dusted stone courtyard, intricate brass incense burners, carved ice stupas, howling blizzard winds
+in a shadowy goblin bazaar, makeshift wooden stalls, flickering tallow candles, hanging animal pelts, cluttered potion bottles, subterranean dampness
+in a grand arcane academy library, multi-story oak bookshelves, floating leather-bound grimoires, stained-glass constellation windows, brass astrolabes, magical dust motes
+in a corrupted shadow fell swamp, twisted blackened trees, murky purple water, glowing poisonous toadstools, low-hanging thick fog, eerie silence
+in a sky-island sanctuary, floating marble ruins, cascading waterfalls dropping into clouds, golden sunbeams, gentle breeze, lush emerald turf
+in a subterranean mushroom forest, towering blue-capped giant fungi, carpet of glowing spores, winding dirt paths, underground stream, damp earthy scent
+in a sunken sea temple, coral-encrusted marble pillars, shimmering sunbeams through clear water, swarming exotic fish, ancient carved glyphs, kelp fronds swaying
+in a volcanic cultist shrine, jagged obsidian altars, glowing red runes carved into stone, pools of bubbling lava, iron hanging cages, sulfurous air
+in an ethereal fae court, giant blooming lotus thrones, shimmering gossamer drapery, gentle petal rain, pearlescent stone pathways, eternal autumn twilight
+in a desolate battlefield tundra, frozen muddy ruts, shattered wooden shields, rusting broadswords, howling arctic wind, pale winter sun
+in a celestial mountaintop temple, gleaming white marble steps, burning brazier fires, unobstructed starry night sky, ancient sundials, crisp thin air
+in an abandoned alchemist's cottage, overgrown wild ivy, shattered glass vials, dried herbs hanging from wooden rafters, overturned cauldron, dusty stone hearth
+in a deep jungle ziggurat, mossy step-pyramids, thick choking vines, carved stone snake heads, damp humid air, calls of unseen beasts
+in a blighted plague village, rotting timber hovels, crows picking at bone-strewn mud, flickering tallow candles, black mark quarantine banners, lingering charnel stench
+in a blood-sacrificing monolith plain, jagged obsidian spires, channels of dried crimson gore, skeletal remains, howling gale under a eclipsed crimson moon
+in a cursed iron dungeon, rust-caked iron maiden pods, dripping torture racks, bone-littered flagstones, faint echoes of weeping, freezing damp air
+in a defiled Cathedral of the Fallen, shattered stained-glass depictions of saints, overturned marble altars, pools of coagulated blood, suspended iron cages, lingering incense smoke
+in an abyssal abyss pit, towering jagged basalt crags, rivers of black bile, tortured souls trapped in stone, swirling ash clouds, suffocating heat
+in a drowned bone marsh, submerged ribcages of forgotten Leviathans, murky black water, gnarled dead trees hanging with nooses, toxic green marsh gas
+in a vampire lord's crypt, velvet-lined mahogany coffins, towering stained-glass gothic arches, wilted black roses, flickering silver candelabras, heavy scent of iron and dust
+in a corrupted flesh grove, pulsing crimson tendrils wrapping around gnarled trees, weeping eye-blooms, bone-reinforced trunks, thick sickening humidity
+in a frozen warlock mausoleum, frost-covered skeletal remains, glowing violet sigils carved in ice, soul-trapping crystals, biting glacial wind
+in a witch's coven clearing, charred bone totems, circle of crushed hemlock, bubbling iron cauldron, hanging animal skulls, eerie purple embers
+in a fallen kingdom's ossuary, towering walls built entirely of human skulls, empty eye sockets, dusty cobblestone aisles, cobwebbed alcoves, dead air
+in a corrupted eldritch shore, black sand beaches, writhing tendrils washing ashore from dark waters, shattered obsidian monoliths, sickly pale moonlight
+in a shadow-warren catacomb, narrow damp stone passages, gnawed bones spilling from wall niches, rusted iron grates, lingering suffocating darkness
+in a cursed gallows hill, creaking wooden gibbets swaying in the wind, skeletal remains in iron cages, flock of circling ravens, desolate grey heath
+in a flayed god's shrine, raw exposed sinew draped over stone altars, rusted hooks hanging from heavy chains, pools of black ichor, low guttural hum
+in an arcane cyber-cathedral, holographic stained-glass depicting mechanical deities, towering copper pipe organs infused with blue mana, neon-lit basalt altars, humming server pews
+in a mana-fueled neon metropolis, rain-slicked cobblestone streets, floating glowing rune advertisements, towering brass skyscrapers, flying enchanted skiffs, flickering street lanterns
+in a crystal-cybernetic workshop, brass mechanical dragons undergoing diagnostic scans, glowing mana-conduits, holographic blueprint scrolls, precision alchemy tools, polished steel workbenches
+in a Techno-Necromancer’s server crypt, glowing purple mana-cables plugged into ancient dragon skulls, humming server racks wrapped in bone, floating soul-data matrices, dark basalt flooring
+in an elemental reactor core, massive bound fire elementals inside plasma containment spheres, glowing copper conduits, warning runes etched into chrome decking, heavy hydraulic dampeners
+in a clockwork sky-fortress, giant interlocking brass gears, glowing blue mana-thrusters, copper-plated battlements, sweeping searchlight runes, whipping cloud cover
+in a cyberpunk alchemy lab, automated robotic stirring arms, glowing neon vats of bubbling potion fluid, digital hydrometers, glass tubing arrays, stainless steel counter surfaces
+in a digital realm of the fae, wireframe enchanted glades, floating crystalline code-blossoms, glowing pixel wisps, holographic lotus pools, geometric synth-grass
+in a runic mech hangar, massive enchanted iron golems suspended in hydraulic gantries, glowing blue power runes, industrial crane cables, oil-stained steel plating, thruster burn marks
+in an arcane data-sanctum, floating leather-bound spellbooks with embedded fiber-optic pages, glowing crystalline hard drives, brass astrolabes displaying star-maps, magical dust motes
+in a techno-druid greenhouse, cybernetic vines woven around chrome pillars, automated misting nozzles spraying liquid mana, glowing solar-panel leaves, glass dome view of a neon city
+in a astral projection station, stasis pods etched with glowing golden wards, neural-link headbands, floating holographic astral charts, polished obsidian floor tiles, soft humming power grids
+in a modern gothic avenue, sleek dark granite skyscrapers topped with ornate Victorian gargoyles, wrought-iron streetlamps casting warm amber LED light, rain-slicked asphalt streets, polished bronze window frames
+in an executive boardroom, floor-to-ceiling lancet arch windows overlooking a misty modern skyline, polished dark walnut conference tables, concealed ambient strip lighting, velvet-upholstered modern executive chairs
+in a high-rise residential penthouse, exposed black brick walls, modern minimalist furniture framed by heavy velvet drapery, wrought-iron spiral staircases, expansive views of fog-draped glass towers
+in a financial district plaza, towering glass-and-steel skyscrapers accented with ribbed stone facades, sleek black marble fountains, wrought-iron perimeter fencing, sharp geometric architecture under moody grey skies
+in a modern metropolitan transit station, soaring pointed-arch steel roof trusses, sleek glass platform screen doors, polished terrazzo floors, dark iron support columns with Victorian floral filigree
+in a luxury fashion boulevard, dark limestone storefronts with Victorian lancet display windows, sleek warm lighting, rain-slicked sidewalks, wrought-iron balcony railings on upper residential flats
+in a high-tech corporate lobby, polished black granite flooring, towering vaulted stone entry arches, minimalist glass reception desks, brushed bronze elevator doors with intricate Victorian engraving
+in a riverside promenade, black iron lampposts casting long shadows over concrete walkways, modern glass-and-steel bridges framed by stone piers, mist rising off dark river water, distant modern skyline views
+in a rooftop garden lounge, sleek teak-wood decking framed by black wrought-iron pergolas, manicured boxwood hedges, glass balustrades overlooking glowing city towers, flickering gas-flame fire pits
+in a contemporary art gallery, stark white museum walls set inside a restored 19th-century brick warehouse, soaring vaulted timber ceilings, polished concrete floors, dramatic modern track lighting
+in an urban coffee bar, floor-to-ceiling black metal window frames, exposed red brickwork, dark leather booths, minimalist brass pendant lights, polished slate countertops
+in a city center park edge, towering modern glass apartments bordering a historic iron gate entrance, wet asphalt pathways, dark canopy of oak trees, glowing warm streetlights in autumn mist

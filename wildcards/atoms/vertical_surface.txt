@@ -1,0 +1,130 @@
+a {material_state} wall
+a {material_state} brick wall
+a {material_state} concrete wall
+a {material_state} stone wall
+a {material_state} plastered wall
+a {material_state} tiled wall
+a {material_state} wooden wall
+a {material_state} wooden partition
+a {material_state} paneled wall
+a {material_state} half-wall
+a {material_state} retaining wall
+a {material_state} low wall
+a {material_state} structural pillar
+a {material_state} concrete pillar
+a {material_state} stone pillar
+a {material_state} waist-high wall
+a {material_state} knee-high wall
+a {material_state} balcony wall
+a {material_state} balcony railing
+a {material_state} rooftop parapet
+a {material_state} stairwell wall
+a {material_state} corridor wall
+a {material_state} hallway wall
+a {material_state} tunnel wall
+a {material_state} subway platform wall
+a {material_state} basement wall
+a {material_state} cellar wall
+a {material_state} castle wall
+a {material_state} fortress wall
+a {material_state} garden wall
+a {material_state} courtyard wall
+a {material_state} boundary wall
+a {material_state} privacy wall
+a {material_state} partition
+a {material_state} room divider
+{material_state} wall
+{material_state} brick wall
+{material_state} concrete wall
+{material_state} stone wall
+{material_state} dry stone wall
+{material_state} plastered wall
+{material_state} stucco wall
+{material_state} adobe wall
+{material_state} cinder block wall
+{material_state} tiled wall
+{material_state} wooden wall
+{material_state} timber-framed wall
+{material_state} log wall
+{material_state} paneled wall
+{material_state} corrugated metal wall
+{material_state} sheet metal wall
+{material_state} glass wall
+{material_state} glass block wall
+{material_state} marble wall
+{material_state} exposed brick wall
+{material_state} half-wall
+{material_state} low wall
+{material_state} retaining wall
+{material_state} boundary wall
+{material_state} garden wall
+{material_state} sea wall
+{material_state} city wall
+{material_state} fortress wall
+{material_state} partition
+{material_state} room divider
+{material_state} cubicle partition
+{material_state} screen
+{material_state} fence
+{material_state} picket fence
+{material_state} chain-link fence
+{material_state} wrought iron fence
+{material_state} wooden fence
+{material_state} stockade fence
+{material_state} split-rail fence
+{material_state} wire mesh fence
+{material_state} bamboo fence
+{material_state} corrugated metal fence
+{material_state} palisade fence
+{material_state} gate
+{material_state} metal gate
+{material_state} wooden gate
+{material_state} door
+{material_state} wooden door
+{material_state} metal door
+{material_state} garage door
+{material_state} roller shutter
+{material_state} barn door
+{material_state} window
+{material_state} window frame
+{material_state} shopfront
+metal panelled wall
+riveted steel wall
+ribbed steel wall
+ribbed hull wall
+hull plating
+armoured wall
+grated wall
+mesh wall
+pipe-covered wall
+cable-draped wall
+wire-covered wall
+neon-lit alley wall
+corridor bulkhead
+bulkhead
+bulkhead door
+blast door
+pressure door
+airlock door
+airlock frame
+elevator shaft wall
+lift door
+docking bay wall
+hangar wall
+containment cell wall
+hydroponic rack
+hydroponic tower
+biodome wall
+habitat dome wall
+bunker wall
+blast shield
+undersea habitat wall
+submarine bulkhead
+submarine hatch
+elevated railway pillar
+maglev track pillar
+monorail pillar
+megastructure support beam
+skyscraper glass wall
+hive wall
+organic alien wall

@@ -1,0 +1,27 @@
+{colors} shorts
+{colors} short shorts
+{colors} booty shorts
+{colors} dolphin shorts
+5|{colors} denim shorts
+{underwear_bottoms}
+{colors} jeans
+skinny jeans
+straight-leg jeans
+bootcut jeans
+flare jeans
+ripped jeans
+distressed jeans
+cropped jeans
+rolled-cuff jeans
+high-waisted jeans
+low-rise jeans
+acid-wash jeans
+stonewash jeans
+black jeans
+{colors} {materials} joggers
+{colors} cropped pants
+leather pants
+vinyl pants
+PVC pants
+{colors} tights
+{colors} leggings

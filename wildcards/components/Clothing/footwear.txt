@@ -1,0 +1,12 @@
+{colors} combat boots
+{colors} leather boots
+{colors} sneakers
+{colors} sandals
+{colors} hiking boots
+{colors} platform boots
+sandals
+sneakers
+pumps
+jordans
+doc martens
+{goth_shoes}

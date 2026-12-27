@@ -1,0 +1,6 @@
+handcuffs
+rope
+chains
+shackles
+holo-shackles
+duct-tape

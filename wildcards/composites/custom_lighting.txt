@@ -1,0 +1,3 @@
+{light_quality} {light_source}
+{light_quality} {light_source} casting deep shadows
+{light_quality} {light_source} reflecting off damp surfaces

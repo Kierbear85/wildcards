@@ -1,0 +1,4 @@
+{atmo_day}
+{atmo_golden}
+{atmo_night}
+{atmo_storm}

@@ -1,0 +1,9 @@
+leather
+silk
+cotton
+denim
+velvet
+lace
+wool
+metal
+lycra

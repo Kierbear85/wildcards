@@ -1,0 +1,5 @@
+from the front
+from the side
+from above
+from behind
+from a nearby window

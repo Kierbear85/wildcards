@@ -1,0 +1,1 @@
+A {storm_type} sweeps through the area, filling the background with {storm_effect}.

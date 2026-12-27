@@ -1,0 +1,7 @@
+sunlight
+direct sunlight
+diffuse daylight
+window light
+moonlight
+skylight
+starlight

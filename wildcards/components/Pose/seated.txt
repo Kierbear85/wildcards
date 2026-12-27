@@ -1,0 +1,2 @@
+{sitting_chair}
+{sitting_surface_seated}

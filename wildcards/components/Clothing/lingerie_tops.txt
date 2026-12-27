@@ -1,0 +1,190 @@
+{colors} lace balconette bra
+{colors} lace demi-cup bra
+{colors} lace plunge bra
+{colors} lace full-cup bra
+{colors} lace triangle bra
+{colors} lace bralette
+{colors} lace bandeau bra
+{colors} lace longline bra
+{colors} lace bustier
+{colors} lace corset top
+{colors} satin balconette bra
+{colors} satin demi-cup bra
+{colors} satin plunge bra
+{colors} satin bralette
+{colors} satin triangle bra
+{colors} silk bralette
+{colors} silk triangle bra
+{colors} silk bandeau bra
+{colors} sheer mesh bralette
+{colors} sheer mesh triangle bra
+{colors} sheer lace bralette
+{colors} sheer lace bandeau
+{colors} embroidered lace bra
+{colors} floral lace bra
+{colors} scalloped lace bra
+{colors} embroidered bralette
+{colors} strappy bralette
+{colors} strappy triangle bra
+{colors} strappy plunge bra
+{colors} multi-strap bralette
+{colors} multi-strap bra
+{colors} cage-style bralette
+{colors} cage-style bra
+{colors} cutout bralette
+{colors} cutout bra
+{colors} side-cutout bralette
+{colors} lace-up bralette
+{colors} lace-up bustier
+{colors} ribbon-laced bustier
+{colors} satin bustier
+{colors} lace bustier
+{colors} structured bustier
+{colors} boned bustier
+{colors} corset-style bustier
+{colors} underbust corset
+{colors} lace corset
+{colors} satin corset
+{colors} sheer corset
+{colors} embroidered corset
+{colors} longline corset
+{colors} longline bra
+{colors} high-neck bralette
+{colors} high-neck lace bra
+{colors} high-neck mesh bralette
+{colors} halter bralette
+{colors} halter-neck bra
+{colors} halter lace bralette
+{colors} halter triangle bra
+{colors} plunge bralette
+{colors} deep-plunge bra
+{colors} deep-plunge lace bralette
+{colors} plunge balconette bra
+{colors} push-up bra
+{colors} lace push-up bra
+{colors} satin push-up bra
+{colors} padded bralette
+{colors} lightly padded bra
+{colors} unlined lace bra
+{colors} unlined mesh bra
+{colors} wireless lace bra
+{colors} wireless bralette
+{colors} soft-cup bra
+{colors} soft lace bralette
+{colors} triangle bralette
+{colors} minimal triangle bra
+{colors} micro triangle bra
+{colors} string bralette
+{colors} string triangle top
+{colors} strappy triangle top
+{colors} adjustable-strap bralette
+{colors} ribbon-tie bralette
+{colors} front-tie bralette
+{colors} wraparound bralette
+{colors} lace wrap bralette
+{colors} satin wrap bralette
+{colors} keyhole bralette
+{colors} keyhole lace bra
+{colors} open-front bralette
+{colors} open-front lace bra
+{colors} open-cup bra
+{colors} open-cup lace bra
+{colors} shelf bra
+{colors} shelf-cup bralette
+{colors} half-cup bra
+{colors} quarter-cup bra
+{colors} demi-cup bra
+{colors} balconette bra
+{colors} sweetheart bra
+{colors} sweetheart bustier
+{colors} sweetheart corset
+{colors} strapless bra
+{colors} strapless lace bra
+{colors} strapless bustier
+{colors} convertible bra
+{colors} lace bandeau
+{colors} satin bandeau
+{colors} sheer bandeau
+{colors} ruched bandeau
+{colors} lace crop top
+{colors} satin lingerie crop top
+{colors} sheer lingerie crop top
+{colors} lace camisole
+{colors} silk camisole
+{colors} satin camisole
+{colors} sheer camisole
+{colors} lace cami top
+{colors} satin cami top
+{colors} spaghetti-strap cami
+{colors} lace cami with built-in bra
+{colors} sheer mesh camisole
+{colors} lace halter top
+{colors} sheer halter lingerie top
+{colors} satin halter top
+{colors} lace peignoir bodice
+{colors} lingerie tank top
+{colors} sheer lingerie tank
+{colors} lace tank top
+{colors} satin tank top
+{colors} cropped bustier
+{colors} cropped corset
+{colors} cropped lace corset
+{colors} cropped satin corset
+{colors} longline bralette
+{colors} longline lace bralette
+{colors} longline satin bra
+{colors} longline bustier bra
+{colors} pearl-adorned bralette
+{colors} jewel-adorned bra
+{colors} rhinestone-trimmed bra
+{colors} crystal-embellished bralette
+{colors} gold-chain-accented bralette
+{colors} silver-chain-accented bralette
+{colors} lace harness bralette
+{colors} strappy harness bra
+{colors} decorative strap bralette
+{colors} ornate lace bustier
+{colors} floral-embroidered bustier
+{colors} rose-embroidered corset
+{colors} ribbon-trimmed bralette
+{colors} bow-adorned bra
+{colors} ribbon-laced corset
+{colors} lace-up side corset
+{colors} lace-up front bustier
+{colors} sheer embroidered bustier
+{colors} sheer lace corset
+{colors} ornate mesh bralette
+{colors} embroidered mesh bra
+{colors} appliqué lace bra
+{colors} scalloped lace balconette
+{colors} floral lace balconette
+{colors} embroidered demi-cup bra
+{colors} sheer plunge bralette
+{colors} strappy plunge bustier
+{colors} decorative cage bralette
+{colors} multi-strap cage bra
+{colors} lace harness top
+{colors} strappy underbust bralette
+{colors} lace underbust bra
+{colors} decorative underbust corset
+{colors} minimal lace triangle top
+{colors} tiny lace bralette
+{colors} minimal string bralette
+{colors} barely-there strappy bralette
+{colors} sheer micro-bralette
+{colors} tiny satin bandeau
+{colors} minimal mesh bandeau
+{colors} open-cup lace bra
+{colors} open-cup strappy bra
+{colors} sheer open-cup bralette
+{colors} ribbon-tie micro-bralette
+{colors} string-tie triangle top
+{colors} tiny halter bralette
+{colors} minimal cage bralette
+{colors} strappy open-front bralette
+{colors} sheer lace harness top
+{colors} ornamental lace breastband
+{colors} decorative chain bralette
+{colors} jewel-strung bralette
+{colors} lace pastie-style top
+{colors} sheer ribbon-wrapped bralette

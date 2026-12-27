@@ -1,0 +1,166 @@
+gothic
+neo-gothic
+romanesque
+renaissance
+baroque
+rococo
+neoclassical
+greek revival
+gothic revival
+art nouveau
+art deco
+arts and crafts
+bauhaus
+modernist
+brutalist
+post-modernist
+deconstructivist
+minimalist
+mid-century modern
+international style
+beaux-arts
+victorian
+neo-victorian
+edwardian
+georgian
+regency
+tudor
+elizabethan
+medieval
+byzantine
+ottoman
+japanese traditional
+chinese imperial
+traditional korean
+colonial
+industrial
+cyberpunk
+solarpunk
+steampunk
+dieselpunk
+atompunk
+biopunk
+cassette futurism
+retro-futurist
+future-gothic
+future-victorian
+future modernist
+neo-tokyo
+neo-paris
+neo-london
+neo-berlin
+neo-shanghai
+neo-seoul
+neo-mediterranean
+post-cyberpunk
+high-tech
+ultra-modern
+space-age
+interstellar
+post-scarcity
+transhumanist
+magitech
+arcane-industrial
+technocratic
+japanese
+traditional japanese
+contemporary japanese
+chinese imperial
+contemporary chinese
+traditional arabian
+moorish
+andalusian
+moroccan
+persian
+ottoman
+byzantine
+mediterranean
+greek island
+italian renaissance
+french provincial
+parisian
+scandinavian
+nordic
+alpine
+russian imperial
+indian
+mughal
+african vernacular
+brutalist soviet
+soviet modernist
+american frontier
+wild west
+tropical colonial
+pristine
+immaculate
+unused
+newly constructed
+under construction
+renovated
+weathered
+worn
+aged
+abandoned
+derelict
+decayed
+dilapidated
+deteriorating
+overgrown
+moss-covered
+flooded
+water-damaged
+fire-damaged
+scorched
+burned-out
+frozen
+snow-covered
+ice-encrusted
+dust-covered
+sand-buried
+rusted
+corroded
+overgrown with vegetation
+partially collapsed
+post-apocalyptic
+war-torn
+reclaimed
+repurposed
+ornate
+opulent
+regal
+monumental
+monolithic
+ornamented
+intricately decorated
+geometrically symmetrical
+asymmetrical
+organic
+biomorphic
+geometric
+angular
+curvilinear
+austere
+utilitarian
+industrial
+mechanical
+modular
+modularist
+monochromatic
+translucent
+glass-dominated
+marble-clad
+wooden
+stone-built
+cavernous
+subterranean
+cliffside
+floating
+underground
+fae-wild
+fairy-built
+dark magic driven
+elementalist
+techno-sorcery
+amazonian
+atlantean
+hex-magic driven
