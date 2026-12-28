@@ -1,1 +1,1 @@
-It is {golden_time}, and the air is thick with {golden_air}, bathing the surroundings in {golden_light}.
+It is __golden_time__, and the air is thick with __golden_air__, bathing the surroundings in __golden_light__.

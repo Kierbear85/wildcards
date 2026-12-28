@@ -1,9 +1,9 @@
 midi dress
 mini dress
 sundress
-{colors} cocktail dress
+__colors__ cocktail dress
 evening dress
-{era} homecoming dress
+__era__ homecoming dress
 a-line dress
 empire waist dress
 fit-and-flare dress
@@ -12,7 +12,7 @@ wrap dress
 shirt dress
 chemise dress
 tea dress
-5|{colors} bodycon dress
+5|__colors__ bodycon dress
 halter dress
 one-Shoulder dress
 off-the-shoulder dress
@@ -21,7 +21,7 @@ pinafore dress
 maxi dress
 sheath dress
 ball gown
-3|{colors} babydoll dress
+3|__colors__ babydoll dress
 peplum dress
 shift dress
 pencil dress
@@ -49,13 +49,13 @@ High-low hemline dress
 Sequin party dress
 Floral midi dress
 One-shoulder evening gown
-{colors} Gingham checkered dress
+__colors__ Gingham checkered dress
 Embellished shift dress
 Asymmetrical wrap dress
-{colors} Lace-up corset dress
+__colors__ Lace-up corset dress
 Bell sleeve swing dress
 Peplum dress
-{colors} Satin slip gown
+__colors__ Satin slip gown
 Denim shirt dress
 Bohemian off-the-shoulder dress
 Crochet lace dress

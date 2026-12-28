@@ -1,1 +1,1 @@
-{hair_lengths} {hair_colors}, styled {hair_styles}
+__hair_lengths__ __hair_colors__, styled __hair_styles__

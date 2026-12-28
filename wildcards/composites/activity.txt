@@ -1,2 +1,2 @@
-{activity_int}
-{activity_ext}
+__activity_int__
+__activity_ext__

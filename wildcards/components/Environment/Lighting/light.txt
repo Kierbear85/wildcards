@@ -1,1 +1,1 @@
-{light_quality} {light_source} illuminating her {light_direction}
+__light_quality__ __light_source__ illuminating her __light_direction__

@@ -1,75 +1,75 @@
-in a {genre} Residential street {TOD}
-in a {genre} Shopping district {TOD}
-in a {genre} Royal palace {TOD}
-in a {genre} City park {TOD}
-in a {genre} Mountain village {TOD}
-in a {genre} Underground market {TOD}
-in a {genre} Coastal settlement {TOD}
-in a {genre} Industrial complex {TOD}
-in a {genre} Ancient ruins {TOD}
-in a {genre} Space station {TOD}
-in a {genre} Magical academy {TOD}
-in a Forest clearing {TOD}
-in a {genre} City centre {TOD}
-in a {genre} Residential neighbourhood {TOD}
-in a {genre} Apartment complex {TOD}
-in a {genre} Town square {TOD}
-in a {genre} Pedestrian boulevard {TOD}
-in a {genre} Commercial waterfront {TOD}
-in a {genre} University campus {TOD}
-in a {genre} Railway station {TOD}
-in a {genre} Public library {TOD}
-in a {genre} Entertainment district {TOD}
-in a {genre} Rooftop terrace {TOD}
-in a {genre} Courtyard {TOD}
-in a {genre} Farming village {TOD}
-in a {genre} Countryside estate {TOD}
-in a {genre} Woodland village {TOD}
-in a {genre} Riverside settlement {TOD}
-in a {genre} Mountain monastery {TOD}
-in a {genre} Desert oasis {TOD}
-in a {genre} Tropical island {TOD}
-in a {genre} Fishing village {TOD}
-in a {genre} Vineyard {TOD}
-in a {genre} Botanical garden {TOD}
-in a {genre} Lakeside resort {TOD}
-in a {genre} Mountain pass {TOD}
-in a {genre} Marketplace {TOD}
-in a {genre} Shopping mall {TOD}
-in a {genre} Merchant quarter {TOD}
-in a {genre} Harbour district {TOD}
-in a {genre} Shipyard {TOD}
-in a {genre} Factory complex {TOD}
-in a {genre} Mining settlement {TOD}
-in a {genre} Warehouse district {TOD}
-in a {genre} Entertainment venue {TOD}
-in a {genre} Restaurant district {TOD}
-in a {genre} Trading outpost {TOD}
-in a {genre} Workshop quarter {TOD}
-in a {genre} Floating city {TOD}
-in a {genre} Underground kingdom {TOD}
-in a {genre} Royal garden {TOD}
-in a {genre} Wizarding quarter {TOD}
-in a {genre} Sacred sanctuary {TOD}
-in a {genre} Temple complex {TOD}
-in a {genre} Enchanted forest {TOD}
-in a {genre} Crystal cavern {TOD}
-in a {genre} Dragon's nesting grounds {TOD}
-in a {genre} Floating island {TOD}
-in a {genre} Frontier settlement {TOD}
-in a {genre} Astral observatory {TOD}
-in a {genre} Colony settlement {TOD}
-in a {genre} Orbital habit{TOD}
-in a {genre} Research facility {TOD}
-in a {genre} Spaceport {TOD}
-in a {genre} Terraforming station {TOD}
-in a {genre} Residential megastructure {TOD}
-in a {genre} Industrial megacity {TOD}
-in a {genre} Alien settlement {TOD}
-in a {genre} Military installation {TOD}
-in a {genre} Terraforming colony {TOD}
-in a {genre} Biodome {TOD}
-in a {genre} Transit hub {TOD}
+in a __genre__ Residential street __TOD__
+in a __genre__ Shopping district __TOD__
+in a __genre__ Royal palace __TOD__
+in a __genre__ City park __TOD__
+in a __genre__ Mountain village __TOD__
+in a __genre__ Underground market __TOD__
+in a __genre__ Coastal settlement __TOD__
+in a __genre__ Industrial complex __TOD__
+in a __genre__ Ancient ruins __TOD__
+in a __genre__ Space station __TOD__
+in a __genre__ Magical academy __TOD__
+in a Forest clearing __TOD__
+in a __genre__ City centre __TOD__
+in a __genre__ Residential neighbourhood __TOD__
+in a __genre__ Apartment complex __TOD__
+in a __genre__ Town square __TOD__
+in a __genre__ Pedestrian boulevard __TOD__
+in a __genre__ Commercial waterfront __TOD__
+in a __genre__ University campus __TOD__
+in a __genre__ Railway station __TOD__
+in a __genre__ Public library __TOD__
+in a __genre__ Entertainment district __TOD__
+in a __genre__ Rooftop terrace __TOD__
+in a __genre__ Courtyard __TOD__
+in a __genre__ Farming village __TOD__
+in a __genre__ Countryside estate __TOD__
+in a __genre__ Woodland village __TOD__
+in a __genre__ Riverside settlement __TOD__
+in a __genre__ Mountain monastery __TOD__
+in a __genre__ Desert oasis __TOD__
+in a __genre__ Tropical island __TOD__
+in a __genre__ Fishing village __TOD__
+in a __genre__ Vineyard __TOD__
+in a __genre__ Botanical garden __TOD__
+in a __genre__ Lakeside resort __TOD__
+in a __genre__ Mountain pass __TOD__
+in a __genre__ Marketplace __TOD__
+in a __genre__ Shopping mall __TOD__
+in a __genre__ Merchant quarter __TOD__
+in a __genre__ Harbour district __TOD__
+in a __genre__ Shipyard __TOD__
+in a __genre__ Factory complex __TOD__
+in a __genre__ Mining settlement __TOD__
+in a __genre__ Warehouse district __TOD__
+in a __genre__ Entertainment venue __TOD__
+in a __genre__ Restaurant district __TOD__
+in a __genre__ Trading outpost __TOD__
+in a __genre__ Workshop quarter __TOD__
+in a __genre__ Floating city __TOD__
+in a __genre__ Underground kingdom __TOD__
+in a __genre__ Royal garden __TOD__
+in a __genre__ Wizarding quarter __TOD__
+in a __genre__ Sacred sanctuary __TOD__
+in a __genre__ Temple complex __TOD__
+in a __genre__ Enchanted forest __TOD__
+in a __genre__ Crystal cavern __TOD__
+in a __genre__ Dragon's nesting grounds __TOD__
+in a __genre__ Floating island __TOD__
+in a __genre__ Frontier settlement __TOD__
+in a __genre__ Astral observatory __TOD__
+in a __genre__ Colony settlement __TOD__
+in a __genre__ Orbital habit__TOD__
+in a __genre__ Research facility __TOD__
+in a __genre__ Spaceport __TOD__
+in a __genre__ Terraforming station __TOD__
+in a __genre__ Residential megastructure __TOD__
+in a __genre__ Industrial megacity __TOD__
+in a __genre__ Alien settlement __TOD__
+in a __genre__ Military installation __TOD__
+in a __genre__ Terraforming colony __TOD__
+in a __genre__ Biodome __TOD__
+in a __genre__ Transit hub __TOD__
 in a futuristic laboratory, sterile white composite walls, diagnostic bio-beds, holographic terminal screens, glass containment pods, overhead ventilation shafts
 in a ruined industrial complex, rusted steel girders, shattered concrete floors, exposed hanging cables, leaking steam pipes, atmospheric haze, rusted machinery
 in a space-station atrium, sprawling multi-story glass observation dome, towering hydroponic palm trees, curved white promenade balconies, view of distant Earth below

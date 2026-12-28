@@ -1,33 +1,33 @@
-{colors} {materials} blouse
-{colors} {materials} crop top
-{colors} {materials} tank top
-{colors} {materials} sweater
-{colors} {materials} corset
-{colors} {materials} shirt
-{lingerie_tops}
-{colors} {materials} t-shirt
-{colors} {materials} cropped t-shirt
-{colors} {materials} high-cropped t-shirt
+__colors__ __materials__ blouse
+__colors__ __materials__ crop top
+__colors__ __materials__ tank top
+__colors__ __materials__ sweater
+__colors__ __materials__ corset
+__colors__ __materials__ shirt
+__lingerie_tops__
+__colors__ __materials__ t-shirt
+__colors__ __materials__ cropped t-shirt
+__colors__ __materials__ high-cropped t-shirt
 bandana top
 strapless shirt
-{colors} {materials} tank top
-{colors} {materials} sweater
-{colors} {materials} corset top
-{colors} cotton graphic t-shirt
-{colors} {materials} corset
+__colors__ __materials__ tank top
+__colors__ __materials__ sweater
+__colors__ __materials__ corset top
+__colors__ cotton graphic t-shirt
+__colors__ __materials__ corset
 bralette
-{colors} {materials} bustier
-{colors} {materials} off-the-shoulder top
-{colors} {materials} halter top
-{colors} {materials} one-shoulder top
-{colors} {materials} sleeveless top 
-{colors} {materials} bodice
-{colors} {materials} long-sleeve shirt
-{colors} {materials} button-down
-{colors} {materials} turtleneck
-{colors} {materials} mock turtleneck
-{colors} cotton baby tee 
-{colors} tube top
+__colors__ __materials__ bustier
+__colors__ __materials__ off-the-shoulder top
+__colors__ __materials__ halter top
+__colors__ __materials__ one-shoulder top
+__colors__ __materials__ sleeveless top 
+__colors__ __materials__ bodice
+__colors__ __materials__ long-sleeve shirt
+__colors__ __materials__ button-down
+__colors__ __materials__ turtleneck
+__colors__ __materials__ mock turtleneck
+__colors__ cotton baby tee 
+__colors__ tube top
 cardigan 
 tunic
 flannel
@@ -37,34 +37,34 @@ raglan shirt
 v-neck top
 camisole
 spaghetti strap top
-{colors} hoodie
-{colors} crop hoodie
+__colors__ hoodie
+__colors__ crop hoodie
 peplum top
-{colors} {materials} fringed top
-{colors} sequin top
-{colors} {materials} sheer top
-{colors} {materials} mesh top
-{colors} {materials} ruffle top
-{colors} {materials} ruched top
-{colors} {materials} smocked top
-{colors} {materials} asymmetric top
-{colors} {materials} cowl neck top
-{colors} {materials} plunging neckline top
-{colors} {materials} choker top
-{colors} {materials} puff sleeve top
-{colors} {materials} bell sleeve top
-{colors} {materials} batwing top
-{colors} {materials} tie-front top
-{colors} {materials} knot front top
-{colors} {materials} ruffled blouse
-{colors} denim shirt
-{colors} leather top
-{colors} lace top
-{colors} embroidered top
-{colors} satin blouse
-{colors} silk blouse
-{colors} {materials} knit top
-{colors} velvet top
+__colors__ __materials__ fringed top
+__colors__ sequin top
+__colors__ __materials__ sheer top
+__colors__ __materials__ mesh top
+__colors__ __materials__ ruffle top
+__colors__ __materials__ ruched top
+__colors__ __materials__ smocked top
+__colors__ __materials__ asymmetric top
+__colors__ __materials__ cowl neck top
+__colors__ __materials__ plunging neckline top
+__colors__ __materials__ choker top
+__colors__ __materials__ puff sleeve top
+__colors__ __materials__ bell sleeve top
+__colors__ __materials__ batwing top
+__colors__ __materials__ tie-front top
+__colors__ __materials__ knot front top
+__colors__ __materials__ ruffled blouse
+__colors__ denim shirt
+__colors__ leather top
+__colors__ lace top
+__colors__ embroidered top
+__colors__ satin blouse
+__colors__ silk blouse
+__colors__ __materials__ knit top
+__colors__ velvet top
 vest top
 cardigan crop
 turtleneck sweater

@@ -1,1 +1,1 @@
-{light_adjectives} {light_sources_detailed}
+__light_adjectives__ __light_sources_detailed__

@@ -1,9 +1,9 @@
-sitting casually next to a {vertical_surface}, leaning back on her arms while her legs swing freely
-sitting perched on the edge of {vertical_surface}, hands gripping the rim and ankles crossed loosely
-sitting cross-legged on {vertical_surface}, her spine straight and hands resting open on her knees
-sitting slumped low on {seated}, knees spread wide and arms draped lazily over the sides
-sitting on {sitting_chair}, bent forward with elbows planted firmly on her knees and chin resting on clasped knuckles
-sitting with her back pressed against {vertical_surface}, one knee drawn tight against her chest while her arm drapes across the shin
-sitting sideways on {sitting_chair}, one leg tucked beneath her thigh and the other dangling freely
-sitting bolt upright on {sitting_chair}, thighs parallel and hands resting flat and squared upon her knees
-sitting sprawled across {sitting_chair}, one leg extended long and the other bent inward, propping her weight up with a single planted hand
+sitting casually next to a __vertical_surface__, leaning back on her arms while her legs swing freely
+sitting perched on the edge of __vertical_surface__, hands gripping the rim and ankles crossed loosely
+sitting cross-legged on __vertical_surface__, her spine straight and hands resting open on her knees
+sitting slumped low on __seated__, knees spread wide and arms draped lazily over the sides
+sitting on __sitting_chair__, bent forward with elbows planted firmly on her knees and chin resting on clasped knuckles
+sitting with her back pressed against __vertical_surface__, one knee drawn tight against her chest while her arm drapes across the shin
+sitting sideways on __sitting_chair__, one leg tucked beneath her thigh and the other dangling freely
+sitting bolt upright on __sitting_chair__, thighs parallel and hands resting flat and squared upon her knees
+sitting sprawled across __sitting_chair__, one leg extended long and the other bent inward, propping her weight up with a single planted hand

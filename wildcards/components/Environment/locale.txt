@@ -1,27 +1,27 @@
-a {art_style} bar 
-a {art_style} club
-a {art_style} cafe
-a {art_style} bookstore
-a {art_style} library
-a {art_style} foodcourt
-a {art_style} restaurant
-a {art_style} lounge
-a {art_style} foyer
-an {art_style} school
-a {art_style} cinema foyer
-a {art_style} games hall
-a {art_style} tavern
-a {art_style} market
-a {art_style} park
-a {art_style} community pool
-a {art_style} riverside footpath
-a {art_style} museum
-a {art_style} open-air market
-a {art_style} refugee market
-a {art_style} courtyard
-a {art_style} ballroom
-a {art_style} conservatory
-a {art_style} atrium
-a {art_style} gallery
-a {art_style} transport hub
-a {art_style} sidewalk
+a __art_style__ bar 
+a __art_style__ club
+a __art_style__ cafe
+a __art_style__ bookstore
+a __art_style__ library
+a __art_style__ foodcourt
+a __art_style__ restaurant
+a __art_style__ lounge
+a __art_style__ foyer
+an __art_style__ school
+a __art_style__ cinema foyer
+a __art_style__ games hall
+a __art_style__ tavern
+a __art_style__ market
+a __art_style__ park
+a __art_style__ community pool
+a __art_style__ riverside footpath
+a __art_style__ museum
+a __art_style__ open-air market
+a __art_style__ refugee market
+a __art_style__ courtyard
+a __art_style__ ballroom
+a __art_style__ conservatory
+a __art_style__ atrium
+a __art_style__ gallery
+a __art_style__ transport hub
+a __art_style__ sidewalk

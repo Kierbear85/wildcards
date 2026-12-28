@@ -1,7 +1,7 @@
-at dawn, {light_dawn}
-in the early morning, {light_morning}
-around midday, {light_noon}
-in the afternoon, {light_afternoon}
-during golden hour, {light_golden_hour}
-during blue hour, {light_blue_hour}
-at night, {light_night}
+at dawn, __light_dawn__
+in the early morning, __light_morning__
+around midday, __light_noon__
+in the afternoon, __light_afternoon__
+during golden hour, __light_golden_hour__
+during blue hour, __light_blue_hour__
+at night, __light_night__

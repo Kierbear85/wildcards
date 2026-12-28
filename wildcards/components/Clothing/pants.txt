@@ -1,10 +1,10 @@
-{colors} shorts
-{colors} short shorts
-{colors} booty shorts
-{colors} dolphin shorts
-5|{colors} denim shorts
-{underwear_bottoms}
-{colors} jeans
+__colors__ shorts
+__colors__ short shorts
+__colors__ booty shorts
+__colors__ dolphin shorts
+5|__colors__ denim shorts
+__underwear_bottoms__
+__colors__ jeans
 skinny jeans
 straight-leg jeans
 bootcut jeans
@@ -18,10 +18,10 @@ low-rise jeans
 acid-wash jeans
 stonewash jeans
 black jeans
-{colors} {materials} joggers
-{colors} cropped pants
+__colors__ __materials__ joggers
+__colors__ cropped pants
 leather pants
 vinyl pants
 PVC pants
-{colors} tights
-{colors} leggings
+__colors__ tights
+__colors__ leggings

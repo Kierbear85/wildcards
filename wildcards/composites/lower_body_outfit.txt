@@ -1,2 +1,2 @@
-{pants}
-{short_skirt}
+__pants__
+__short_skirt__

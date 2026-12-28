@@ -3,8 +3,8 @@ microskirt
 tennis skirt
 denim miniskirt
 a-line miniskirt
-{colors} bodycon miniskirt
-{leather_color} leather miniskirt
+__colors__ bodycon miniskirt
+__leather_color__ leather miniskirt
 satin miniskirt
 cargo miniskirt
 corduroy miniskirt

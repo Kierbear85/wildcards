@@ -2,30 +2,30 @@ string bikini
 bikini
 microbikini
 one-piece swimsuit
-{colors} swimsuit
-{colors} bikini
-{colors} one-piece
-{colors} tankini
-{colors} rash guard
-{colors} swimdress
-{colors} cover-up
-{colors} sarong
-{colors} pareo
-{colors} sunsuit
-{colors} burkini
-{colors} monokini
-{colors} cutout swimsuit
-{colors} high-cut swimsuit
-{colors} low-cut swimsuit
-{colors} plunge swimsuit
-{colors} maillot
-{colors} vintage swimsuit
-{colors} retro swimsuit
-{colors} swimshirt
-{colors} swim skirt
-{colors} swim shorts
-{colors} board shorts
-{colors} swim trunks
+__colors__ swimsuit
+__colors__ bikini
+__colors__ one-piece
+__colors__ tankini
+__colors__ rash guard
+__colors__ swimdress
+__colors__ cover-up
+__colors__ sarong
+__colors__ pareo
+__colors__ sunsuit
+__colors__ burkini
+__colors__ monokini
+__colors__ cutout swimsuit
+__colors__ high-cut swimsuit
+__colors__ low-cut swimsuit
+__colors__ plunge swimsuit
+__colors__ maillot
+__colors__ vintage swimsuit
+__colors__ retro swimsuit
+__colors__ swimshirt
+__colors__ swim skirt
+__colors__ swim shorts
+__colors__ board shorts
+__colors__ swim trunks
 high-waisted bikini
 high-waisted one-piece
 triangle bikini

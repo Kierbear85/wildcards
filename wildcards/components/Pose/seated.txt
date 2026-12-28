@@ -1,2 +1,2 @@
-{sitting_chair}
-{sitting_surface_seated}
+__sitting_chair__
+__sitting_surface_seated__

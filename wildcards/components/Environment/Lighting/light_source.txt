@@ -1,2 +1,2 @@
-{natural_light}
-{artificial_light}
+__natural_light__
+__artificial_light__

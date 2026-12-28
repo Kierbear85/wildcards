@@ -1,3 +1,3 @@
-{light_quality} {light_source}
-{light_quality} {light_source} casting deep shadows
-{light_quality} {light_source} reflecting off damp surfaces
+__light_quality__ __light_source__
+__light_quality__ __light_source__ casting deep shadows
+__light_quality__ __light_source__ reflecting off damp surfaces

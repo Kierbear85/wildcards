@@ -1,3 +1,3 @@
-10|{medium_shot}
-8|{fullbody_shot}
-5|{closeup_shot}
+10|__medium_shot__
+8|__fullbody_shot__
+5|__closeup_shot__

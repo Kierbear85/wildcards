@@ -1,1 +1,1 @@
-Night has fallen, and the {night_weather} is illuminated by {night_light}.
+Night has fallen, and the __night_weather__ is illuminated by __night_light__.

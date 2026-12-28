@@ -1,5 +1,5 @@
-{tops}
-{tops} with {colors} accessories
-{colors} {outerwear} over a {tops}
-{colors} leather jacket over a {tops}
-{colors} {outerwear} over a {tops}, left open
+__tops__
+__tops__ with __colors__ accessories
+__colors__ __outerwear__ over a __tops__
+__colors__ leather jacket over a __tops__
+__colors__ __outerwear__ over a __tops__, left open

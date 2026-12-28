@@ -1,3 +1,3 @@
-full-length standing shot from head to toe, {camera_fullbody}, {f_stop_fullbody}
-wide full-body environmental portrait, {camera_fullbody}, {f_stop_fullbody}
-ground-level full-length shot {camera_fullbody}, {f_stop_fullbody}
+full-length standing shot from head to toe, __camera_fullbody__, __f_stop_fullbody__
+wide full-body environmental portrait, __camera_fullbody__, __f_stop_fullbody__
+ground-level full-length shot __camera_fullbody__, __f_stop_fullbody__

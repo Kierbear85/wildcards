@@ -1,4 +1,4 @@
-{atmo_day}
-{atmo_golden}
-{atmo_night}
-{atmo_storm}
+__atmo_day__
+__atmo_golden__
+__atmo_night__
+__atmo_storm__

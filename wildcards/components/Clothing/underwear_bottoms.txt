@@ -1,120 +1,120 @@
-{colors} lace-trimmed bikini briefs
-{colors} high-waisted lace briefs
-{colors} low-rise bikini briefs
-{colors} classic cotton briefs
-{colors} high-cut briefs
-{colors} French-cut briefs
-{colors} cheeky briefs
-{colors} seamless cheeky briefs
-{colors} lace cheeky briefs
-{colors} satin bikini briefs
-{colors} silk bikini briefs
-{colors} microfiber bikini briefs
-{colors} high-waisted retro briefs
-{colors} vintage-inspired full briefs
-{colors} pin-up high-waisted briefs
-{colors} ruched-back briefs
-{colors} ribbon-trimmed briefs
-{colors} scalloped-lace briefs
-{colors} sheer lace briefs
-{colors} semi-sheer mesh briefs
-{colors} embroidered lace briefs
-{colors} floral lace briefs
-{colors} satin-trimmed briefs
-{colors} bow-adorned briefs
-{colors} side-tie bikini bottoms
-{colors} adjustable string bikini bottoms
-{colors} string panties
-{colors} minimal string briefs
-{colors} lace string briefs
-{colors} sheer string briefs
-{colors} strappy string briefs
-{colors} double-strap bikini briefs
-{colors} multi-strap bikini briefs
-{colors} cutout bikini briefs
-{colors} side-cutout briefs
-{colors} open-side briefs
-{colors} high-leg bikini briefs
-{colors} high-leg lace briefs
-{colors} high-rise thong
-{colors} low-rise thong
-{colors} classic thong
-{colors} lace thong
-{colors} seamless thong
-{colors} satin thong
-{colors} silk thong
-{colors} sheer thong
-{colors} embroidered thong
-{colors} strappy thong
-{colors} double-strap thong
-{colors} V-shaped thong
-{colors} high-cut thong
-{colors} cheeky thong
-{colors} lace Brazilian briefs
-{colors} Brazilian-cut briefs
-{colors} high-waisted Brazilian briefs
-{colors} lace Brazilian panties
-{colors} cheeky Brazilian bottoms
-{colors} satin Brazilian briefs
-{colors} French-cut Brazilian briefs
-{colors} high-waisted French knickers
-{colors} lace French knickers
-{colors} satin French knickers
-{colors} silk French knickers
-{colors} ruffled French knickers
-{colors} open-front French knickers
-{colors} lace tap pants
-{colors} satin tap pants
-{colors} silk tap pants
-{colors} sheer tap pants
-{colors} ruffled tap pants
-{colors} high-waisted tap pants
-{colors} lace boyshorts
-{colors} satin boyshorts
-{colors} silk boyshorts
-{colors} sheer boyshorts
-{colors} high-waisted boyshorts
-{colors} cheeky boyshorts
-{colors} lace shorts
-{colors} satin lingerie shorts
-{colors} silk lingerie shorts
-{colors} sheer lingerie shorts
-{colors} ruffled lingerie shorts
-{colors} high-waisted lingerie shorts
-{colors} lace culottes
-{colors} sheer lace culottes
-{colors} satin culottes
-{colors} high-waisted culottes
-{colors} retro lingerie bloomers
-{colors} lace-trimmed bloomers
-{colors} sheer ruffled bloomers
-{colors} satin bloomers
-{colors} victorian-style bloomers
-{colors} ruffled knickers
-{colors} lace knickers
-{colors} satin knickers
-{colors} sheer knickers
-{colors} high-waisted knickers
-{colors} vintage lace knickers
-{colors} ruffled satin knickers
-{colors} lace garter briefs
-{colors} garter-panel briefs
-{colors} strappy garter briefs
-{colors} open-crotch briefs
-{colors} open-crotch panties
-{colors} open-crotch lace briefs
-{colors} open-crotch thong
-{colors} crotchless lace briefs
-{colors} crotchless panties
-{colors} strappy crotchless briefs
-{colors} lace side-tie bottoms
-{colors} lace-up lingerie bottoms
-{colors} ribbon-laced briefs
-{colors} corset-style briefs
-{colors} high-waisted corset briefs
-{colors} strappy high-waisted briefs
-{colors} cutout high-waisted briefs
-{colors} sheer high-waisted briefs
-{colors} lace high-rise briefs
-{colors} satin high-rise briefs
-{colors} retro high-rise briefs
+__colors__ lace-trimmed bikini briefs
+__colors__ high-waisted lace briefs
+__colors__ low-rise bikini briefs
+__colors__ classic cotton briefs
+__colors__ high-cut briefs
+__colors__ French-cut briefs
+__colors__ cheeky briefs
+__colors__ seamless cheeky briefs
+__colors__ lace cheeky briefs
+__colors__ satin bikini briefs
+__colors__ silk bikini briefs
+__colors__ microfiber bikini briefs
+__colors__ high-waisted retro briefs
+__colors__ vintage-inspired full briefs
+__colors__ pin-up high-waisted briefs
+__colors__ ruched-back briefs
+__colors__ ribbon-trimmed briefs
+__colors__ scalloped-lace briefs
+__colors__ sheer lace briefs
+__colors__ semi-sheer mesh briefs
+__colors__ embroidered lace briefs
+__colors__ floral lace briefs
+__colors__ satin-trimmed briefs
+__colors__ bow-adorned briefs
+__colors__ side-tie bikini bottoms
+__colors__ adjustable string bikini bottoms
+__colors__ string panties
+__colors__ minimal string briefs
+__colors__ lace string briefs
+__colors__ sheer string briefs
+__colors__ strappy string briefs
+__colors__ double-strap bikini briefs
+__colors__ multi-strap bikini briefs
+__colors__ cutout bikini briefs
+__colors__ side-cutout briefs
+__colors__ open-side briefs
+__colors__ high-leg bikini briefs
+__colors__ high-leg lace briefs
+__colors__ high-rise thong
+__colors__ low-rise thong
+__colors__ classic thong
+__colors__ lace thong
+__colors__ seamless thong
+__colors__ satin thong
+__colors__ silk thong
+__colors__ sheer thong
+__colors__ embroidered thong
+__colors__ strappy thong
+__colors__ double-strap thong
+__colors__ V-shaped thong
+__colors__ high-cut thong
+__colors__ cheeky thong
+__colors__ lace Brazilian briefs
+__colors__ Brazilian-cut briefs
+__colors__ high-waisted Brazilian briefs
+__colors__ lace Brazilian panties
+__colors__ cheeky Brazilian bottoms
+__colors__ satin Brazilian briefs
+__colors__ French-cut Brazilian briefs
+__colors__ high-waisted French knickers
+__colors__ lace French knickers
+__colors__ satin French knickers
+__colors__ silk French knickers
+__colors__ ruffled French knickers
+__colors__ open-front French knickers
+__colors__ lace tap pants
+__colors__ satin tap pants
+__colors__ silk tap pants
+__colors__ sheer tap pants
+__colors__ ruffled tap pants
+__colors__ high-waisted tap pants
+__colors__ lace boyshorts
+__colors__ satin boyshorts
+__colors__ silk boyshorts
+__colors__ sheer boyshorts
+__colors__ high-waisted boyshorts
+__colors__ cheeky boyshorts
+__colors__ lace shorts
+__colors__ satin lingerie shorts
+__colors__ silk lingerie shorts
+__colors__ sheer lingerie shorts
+__colors__ ruffled lingerie shorts
+__colors__ high-waisted lingerie shorts
+__colors__ lace culottes
+__colors__ sheer lace culottes
+__colors__ satin culottes
+__colors__ high-waisted culottes
+__colors__ retro lingerie bloomers
+__colors__ lace-trimmed bloomers
+__colors__ sheer ruffled bloomers
+__colors__ satin bloomers
+__colors__ victorian-style bloomers
+__colors__ ruffled knickers
+__colors__ lace knickers
+__colors__ satin knickers
+__colors__ sheer knickers
+__colors__ high-waisted knickers
+__colors__ vintage lace knickers
+__colors__ ruffled satin knickers
+__colors__ lace garter briefs
+__colors__ garter-panel briefs
+__colors__ strappy garter briefs
+__colors__ open-crotch briefs
+__colors__ open-crotch panties
+__colors__ open-crotch lace briefs
+__colors__ open-crotch thong
+__colors__ crotchless lace briefs
+__colors__ crotchless panties
+__colors__ strappy crotchless briefs
+__colors__ lace side-tie bottoms
+__colors__ lace-up lingerie bottoms
+__colors__ ribbon-laced briefs
+__colors__ corset-style briefs
+__colors__ high-waisted corset briefs
+__colors__ strappy high-waisted briefs
+__colors__ cutout high-waisted briefs
+__colors__ sheer high-waisted briefs
+__colors__ lace high-rise briefs
+__colors__ satin high-rise briefs
+__colors__ retro high-rise briefs

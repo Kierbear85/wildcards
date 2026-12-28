@@ -1,7 +1,7 @@
-{colors} heels
-{colors} strappy heels
+__colors__ heels
+__colors__ strappy heels
 stiletto heels
-{colors} stiletto heels
+__colors__ stiletto heels
 chucks
 elegant strappy high-heeled sandals
 minimalist barely-there sandals
@@ -48,4 +48,4 @@ polished kitten-heel pumps
 sleek leather mule shoes
 tall leather workboots
 leather legwraps
-10|{goth_shoes}
+10|__goth_shoes__

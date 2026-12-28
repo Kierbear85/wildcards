@@ -1,12 +1,12 @@
-standing with her back pressed against a {wall} wall, one knee bent upward and one foot planted flat while her arms remain folded
-standing with one shoulder resting against a {wall} wall, ankles crossed and arms folded loosely across her chest
+standing with her back pressed against a __wall__ wall, one knee bent upward and one foot planted flat while her arms remain folded
+standing with one shoulder resting against a __wall__ wall, ankles crossed and arms folded loosely across her chest
 standing with her hip leaning against the edge of a table, one hand braced behind her while the other rests on her thigh
-standing with both palms resting against a {wall} wall behind her, arms extended and one leg crossed casually over the other
+standing with both palms resting against a __wall__ wall behind her, arms extended and one leg crossed casually over the other
 standing with her back against a vertical surface, both hands tucked into her pockets and one ankle crossed over the other
-standing with one forearm resting against a {wall} wall, torso leaning slightly toward it and the opposite arm hanging loose
+standing with one forearm resting against a __wall__ wall, torso leaning slightly toward it and the opposite arm hanging loose
 standing beside a doorway with one shoulder pressed against the frame, arms folded and one knee slightly bent
 standing with both hands resting on a railing in front of her, arms straight and weight shifted forward onto her hands
 standing with her back against a pillar, one leg straight and the other bent with the sole of her foot resting against the surface
 standing casually against a countertop with both hands resting behind her on the edge, elbows slightly bent and shoulders relaxed
-standing with one hip pressed against a {wall} wall, one foot flat and the other angled outward while her arms hang loosely
+standing with one hip pressed against a __wall__ wall, one foot flat and the other angled outward while her arms hang loosely
 standing beneath a doorway with one shoulder against the frame, arms crossed and head turned toward the room

@@ -1,2 +1,2 @@
-{kneeling}
-{pose}
+__kneeling__
+__pose__

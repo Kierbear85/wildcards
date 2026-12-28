@@ -1,36 +1,36 @@
-leaning against a marble pillar, observing the room with {lighting_int}
-descending a grand staircase with {lighting_int}
+leaning against a marble pillar, observing the room with __lighting_int__
+descending a grand staircase with __lighting_int__
 pausing beside an open window to watch the rain
-examining an unusual object she has just discovered with {lighting_int}
-reaching for an item displayed on a nearby shelf with {lighting_int}
-browsing through a collection of curiosities with {lighting_int}
-weaving through a crowded reception with {lighting_int}
-slipping through a half-open doorway with {lighting_int}
-descending a staircase while glancing back over her shoulder with {lighting_int}
-ascending a staircase with one hand resting on the banister with {lighting_int}
-crossing a room while gathering the hem of her skirt with {lighting_int}
+examining an unusual object she has just discovered with __lighting_int__
+reaching for an item displayed on a nearby shelf with __lighting_int__
+browsing through a collection of curiosities with __lighting_int__
+weaving through a crowded reception with __lighting_int__
+slipping through a half-open doorway with __lighting_int__
+descending a staircase while glancing back over her shoulder with __lighting_int__
+ascending a staircase with one hand resting on the banister with __lighting_int__
+crossing a room while gathering the hem of her skirt with __lighting_int__
 pausing beside an open doorway to peer inside
 looking through a tall window at something outside
 standing beside a window while watching the world beyond it
 resting her hands on a windowsill while lost in thought
 watching the rain trickle down a windowpane
-examining an ornate frame hanging on the wall with {lighting_int}
-studying a painting with her head tilted thoughtfully with {lighting_int}
-reaching up to inspect an object on a high shelf with {lighting_int}
-running her fingers along the spines of books on a shelf with {lighting_int}
+examining an ornate frame hanging on the wall with __lighting_int__
+studying a painting with her head tilted thoughtfully with __lighting_int__
+reaching up to inspect an object on a high shelf with __lighting_int__
+running her fingers along the spines of books on a shelf with __lighting_int__
 warming her hands near a fireplace
 watching sparks rise from a fireplace
 reaching across a table to accept a plate
-leaving a group of acquaintances to explore the room with {lighting_int}
-trying to catch the attention of someone across the room with {lighting_int}
-making eye contact with a stranger across a crowded room with {lighting_int}
-signing a document at a writing desk with {lighting_int}
+leaving a group of acquaintances to explore the room with __lighting_int__
+trying to catch the attention of someone across the room with __lighting_int__
+making eye contact with a stranger across a crowded room with __lighting_int__
+signing a document at a writing desk with __lighting_int__
 writing a short note with a fountain pen
 blotting fresh ink on a handwritten letter
-pausing to observe an unfamiliar person who has entered the room with {lighting_int}
-studying a room before deciding where to go next with {lighting_int}
+pausing to observe an unfamiliar person who has entered the room with __lighting_int__
+studying a room before deciding where to go next with __lighting_int__
 perching on the edge of a windowsill while reading
-unfastening a cloak after stepping indoors with {lighting_int}
-arranging several garments across a bed with {lighting_int}
-selecting an outfit from a crowded wardrobe with {lighting_int}
-climbing a short flight of steps two at a time with {lighting_int}
+unfastening a cloak after stepping indoors with __lighting_int__
+arranging several garments across a bed with __lighting_int__
+selecting an outfit from a crowded wardrobe with __lighting_int__
+climbing a short flight of steps two at a time with __lighting_int__

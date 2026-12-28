@@ -1,2 +1,2 @@
-{age_adult}
-3|{age_young}
+__age_adult__
+3|__age_young__

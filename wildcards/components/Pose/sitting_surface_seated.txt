@@ -1,10 +1,10 @@
-a {environmental_mats} chair
+a __environmental_mats__ chair
 a park bench
 a low wall
-a {environmental_mats} bench
+a __environmental_mats__ bench
 a sturdy crate
 a broad windowsill
-a low {environmental_mats} barrier
+a low __environmental_mats__ barrier
 a bed
 a low stone wall
 a wooden crate

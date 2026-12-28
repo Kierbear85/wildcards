@@ -1,25 +1,25 @@
-{outerwear}, {tops} with {pants}, and {shoes}
-{tops}, {short_skirt} with {shoes}
-10|{tops}, {short_skirt}, {footfetish} and {shoes}
-5|{outerwear}, {tops}, {short_skirt}, {footfetish} and {shoes}
-3|{outerwear}, {lingerie_tops}, {pants} with {shoes}
-3|{anime}
-4|{roleplayscifi}
-4|{roleplay}
-3|{tops}, {scifi_lower_body_clothes} and boots
-4|{costume}
-5|{lingerie}
-{sleepwear}
-{swimsuit}
-5|{dress}, {footfetish} with {shoes}
-{tops}, {pants}, {shoes}
-5|{lingerie_tops}, {short_skirt}, {footfetish} and {shoes}
-{outerwear}, {tops}, {pants}, {shoes}
-3|{outerwear}, {lingerie_tops}, {short_skirt}, {footfetish} and {shoes}
-5|{goth}
-{scifi_upper_body_clothes}, {scifi_lower_body_clothes}
-4|{disney}
-6|{schooluniform}
-4|{business}
-{sportsuniform}
-3|{traveller}
+__outerwear__, __tops__ with __pants__, and __shoes__
+__tops__, __short_skirt__ with __shoes__
+10|__tops__, __short_skirt__, __footfetish__ and __shoes__
+5|__outerwear__, __tops__, __short_skirt__, __footfetish__ and __shoes__
+3|__outerwear__, __lingerie_tops__, __pants__ with __shoes__
+3|__anime__
+4|__roleplayscifi__
+4|__roleplay__
+3|__tops__, __scifi_lower_body_clothes__ and boots
+4|__costume__
+5|__lingerie__
+__sleepwear__
+__swimsuit__
+5|__dress__, __footfetish__ with __shoes__
+__tops__, __pants__, __shoes__
+5|__lingerie_tops__, __short_skirt__, __footfetish__ and __shoes__
+__outerwear__, __tops__, __pants__, __shoes__
+3|__outerwear__, __lingerie_tops__, __short_skirt__, __footfetish__ and __shoes__
+5|__goth__
+__scifi_upper_body_clothes__, __scifi_lower_body_clothes__
+4|__disney__
+6|__schooluniform__
+4|__business__
+__sportsuniform__
+3|__traveller__

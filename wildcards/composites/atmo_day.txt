@@ -1,2 +1,2 @@
-It is mid-afternoon, with {day_weather} filtering down into the scene.
-The scene is set under a {day_sky} midday sky, casting {day_shadows} across the architecture.
+It is mid-afternoon, with __day_weather__ filtering down into the scene.
+The scene is set under a __day_sky__ midday sky, casting __day_shadows__ across the architecture.

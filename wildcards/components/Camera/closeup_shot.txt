@@ -1,3 +1,3 @@
-close-up headshot {camera_closeup}, {f_stop_closeup}
-tight portrait framed from the collarbone up, {camera_closeup}, {f_stop_closeup}
-intimate cropped portrait {camera_closeup}, {f_stop_closeup}
+close-up headshot __camera_closeup__, __f_stop_closeup__
+tight portrait framed from the collarbone up, __camera_closeup__, __f_stop_closeup__
+intimate cropped portrait __camera_closeup__, __f_stop_closeup__
